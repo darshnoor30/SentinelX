@@ -79,8 +79,11 @@ jobs:
           format: json
           output: api-container-security.json
       - name: Build console image
+        id: console_build
+        if: ${{ !cancelled() }}
         run: docker build -t sentinelx-console:ci frontend
       - name: Scan console image
+        if: ${{ !cancelled() && steps.console_build.outcome == 'success' }}
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           version: 'v0.76.2'
