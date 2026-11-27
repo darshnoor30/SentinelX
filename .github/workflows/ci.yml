@@ -91,6 +91,14 @@ jobs:
           severity: HIGH,CRITICAL
           format: json
           output: console-container-security.json
+      - name: Summarize container vulnerabilities
+        if: always()
+        run: |
+          for report in api-container-security.json console-container-security.json; do
+            if [ -f "$report" ]; then
+              jq -r '.Results[]? | .Target as $target | .Vulnerabilities[]? | [$target, .VulnerabilityID, .PkgName, .InstalledVersion, .FixedVersion, .Severity] | @tsv' "$report"
+            fi
+          done
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         if: always()
         with:
