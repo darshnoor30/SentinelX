@@ -48,6 +48,7 @@ jobs:
       - name: Scan source for secrets and configuration issues
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
+          version: 'v0.76.2'
           scan-type: fs
           scan-ref: .
           scanners: secret,misconfig
@@ -60,6 +61,7 @@ jobs:
       - name: Scan API image
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
+          version: 'v0.76.2'
           image-ref: sentinelx-api:ci
           scanners: vuln
           exit-code: '1'
@@ -71,6 +73,7 @@ jobs:
       - name: Scan console image
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
+          version: 'v0.76.2'
           image-ref: sentinelx-console:ci
           scanners: vuln
           exit-code: '1'
