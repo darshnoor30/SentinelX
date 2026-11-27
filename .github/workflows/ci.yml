@@ -1,0 +1,84 @@
+name: Evidence and detection validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: sentinelx_test
+          POSTGRES_PASSWORD: ci_only_ephemeral_password
+          POSTGRES_DB: sentinelx_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U sentinelx_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - run: pip install -r backend/requirements.lock
+      - run: python -m pytest backend/tests -q
+        env:
+          PYTHONPATH: backend
+          SX_POSTGRES_TEST_URL: postgresql+psycopg://sentinelx_test:ci_only_ephemeral_password@localhost:5432/sentinelx_test
+      - run: pip-audit --format json --output reports/python-audit.json
+      - run: npm ci && npm run build && npm audit --audit-level=high
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium && npm test
+        working-directory: frontend
+      - run: python scripts/sbom.py
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: validation-and-supply-chain
+          path: reports/
+
+  container-and-source-security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Scan source for secrets and configuration issues
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: secret,misconfig
+          exit-code: '1'
+          severity: HIGH,CRITICAL
+          format: json
+          output: source-security.json
+      - name: Build API image
+        run: docker build -t sentinelx-api:ci backend
+      - name: Scan API image
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          image-ref: sentinelx-api:ci
+          scanners: vuln
+          exit-code: '1'
+          severity: HIGH,CRITICAL
+          format: json
+          output: api-container-security.json
+      - name: Build console image
+        run: docker build -t sentinelx-console:ci frontend
+      - name: Scan console image
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          image-ref: sentinelx-console:ci
+          scanners: vuln
+          exit-code: '1'
+          severity: HIGH,CRITICAL
+          format: json
+          output: console-container-security.json
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with:
+          name: container-and-source-security
+          path: '*security.json'

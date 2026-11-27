@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "verified_on": "2026-11-26",
+  "backend_passed": 248,
+  "backend_skipped": 1,
+  "browser_passed": 15,
+  "frontend_build": "passed: optimized build, TypeScript and prerender",
+  "real_source_units": 62403,
+  "accepted_records": 60946,
+  "retained_rejections": 1457,
+  "scenario_groups": 5,
+  "models": 2,
+  "training_records": 155,
+  "validation_records": 60788,
+  "integrity_valid": true,
+  "python_advisories": 0,
+  "npm_advisories": 0,
+  "sbom_components": 133,
+  "local_sqlite_recovery": "passed",
+  "production_launch_validated": false,
+  "limitations": [
+    "No PostgreSQL/container service locally",
+    "No hosting/domain/SSO selected",
+    "No independent benign/event-labelled or blind benchmark",
+    "No container OS scan or live public load/identity acceptance"
+  ],
+  "http_concurrent_clients": 8,
+  "http_restart_acknowledged_event_loss": 0,
+  "additional_hardening": [
+    "Reject unbound research artifacts during production organization binding",
+    "Exclude private configuration and local builds from Docker contexts"
+  ],
+  "subject_binding_policy": "implemented and locally tested; external provider not verified",
+  "reviewed_benchmark_workflow": "implemented; independent real labels unavailable",
+  "password_lock_contention": "scrypt moved outside ledger transaction"
+}

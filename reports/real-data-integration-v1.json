@@ -1,0 +1,1571 @@
+{
+  "source_commit": "5879f5423e6c08df2b22b63f7b36e84866f9c51c",
+  "dataset_ids": {
+    "nmap": "4c756bd1e4f6486c85ac22f6e35784ad",
+    "encoded_powershell": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+    "dnsadmins_member_added": "e4d011c3120e4f1f8cffb1b7b123fab7",
+    "purplesharp_remote_spray_xml": "ca3bfe30bcf246d98f3d673c775024a3",
+    "purplesharp_valid_users_ntlm_xml": "024688009ae549b1a81fbdebe4b51025"
+  },
+  "files": [
+    {
+      "id": "4c756bd1e4f6486c85ac22f6e35784ad",
+      "name": "nmap",
+      "scenario": "nmap",
+      "created_at": "2026-11-25T18:36:57.338209+00:00",
+      "created_by": "integration:operator",
+      "mode": "historical replay",
+      "labels": "unlabelled events; scenario description is not event ground truth",
+      "files": [
+        {
+          "id": "bf07e38df6f2431f81b562b3fda0a965",
+          "dataset_id": "4c756bd1e4f6486c85ac22f6e35784ad",
+          "name": "horizontal.log",
+          "raw_sha256": "14550c40b75de0cc19a0a922fb0b183f04ddabb68c5defa3bb12c09bbd7215ad",
+          "bytes": 26924,
+          "format": "vpc",
+          "uploaded_at": "2026-11-25T18:36:57.366216+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 255,
+          "accepted": 255,
+          "rejected": 0,
+          "record_root": "18412bdd2415742805e1764ee9cf9aacd301d260674bf3d7f856da8b6d5df2c8",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:16.033267+00:00"
+        },
+        {
+          "id": "6fe542a5209a4c3fa02237fe15b3dcb5",
+          "dataset_id": "4c756bd1e4f6486c85ac22f6e35784ad",
+          "name": "vertical.log",
+          "raw_sha256": "870c9b484d18c12ec01856ba49191815b08182a35b786299877f8db0ac6a516d",
+          "bytes": 6509584,
+          "format": "vpc",
+          "uploaded_at": "2026-11-25T18:36:57.394266+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 60356,
+          "accepted": 60356,
+          "rejected": 0,
+          "record_root": "c8f3c5d8d92e73020e4edd7a9737865ad34143e40861f0dfa0a1e0ec3969bb7c",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:15.862380+00:00"
+        }
+      ]
+    },
+    {
+      "id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+      "name": "encoded_powershell",
+      "scenario": "encoded_powershell",
+      "created_at": "2026-11-25T18:36:57.446740+00:00",
+      "created_by": "integration:operator",
+      "mode": "historical replay",
+      "labels": "unlabelled events; scenario description is not event ground truth",
+      "files": [
+        {
+          "id": "f830435fdb2e4709aad4a6fcf2d75432",
+          "dataset_id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+          "name": "explorer_spawns_windows-sysmon.log",
+          "raw_sha256": "9200692ad74037b5234fe6f7da733d3e416b0ea8bb7f6d8ebb5bd16fc39b8b22",
+          "bytes": 13142,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.474521+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 4,
+          "accepted": 4,
+          "rejected": 0,
+          "record_root": "bea9fd180512f97bb67f0a601b9ba894493d98065edc6a2c06fba35b4bc05ef9",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:16.647218+00:00"
+        },
+        {
+          "id": "e904a7916dc840deb676530a80d2b971",
+          "dataset_id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+          "name": "padded_windows-sysmon.log",
+          "raw_sha256": "0324ee4e5f2cb4c761e10862808c37a046097a2ad800d034490e3980c3e86dec",
+          "bytes": 11135,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.524695+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 3,
+          "accepted": 3,
+          "rejected": 0,
+          "record_root": "48760e87f1985371ae66fbc485d1159a9a3a600ca960671d689c49f9b7df7bb2",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:16.619222+00:00"
+        },
+        {
+          "id": "4ba9e71c2c454220a151366c643b9b71",
+          "dataset_id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+          "name": "windows-security.log",
+          "raw_sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+          "bytes": 1409,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.554230+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 1,
+          "accepted": 1,
+          "rejected": 0,
+          "record_root": "f58c48e95a3025dee30a5795632993fec5be1db59b932267fbe10454f611b597",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:36:57.922609+00:00"
+        },
+        {
+          "id": "d388a00a0d004d2ba6b4c0fdcc19271e",
+          "dataset_id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+          "name": "windows-sysmon.log",
+          "raw_sha256": "b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05",
+          "bytes": 2012605,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.579220+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 1185,
+          "accepted": 64,
+          "rejected": 1121,
+          "record_root": "57020095f83b170388ba95271be96ea3bd16c6f03aeb622d0b6ba0d5b1d11b3b",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:16.434213+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e4d011c3120e4f1f8cffb1b7b123fab7",
+      "name": "dnsadmins_member_added",
+      "scenario": "dnsadmins_member_added",
+      "created_at": "2026-11-25T18:36:57.612637+00:00",
+      "created_by": "integration:operator",
+      "mode": "historical replay",
+      "labels": "unlabelled events; scenario description is not event ground truth",
+      "files": [
+        {
+          "id": "00f193773f114e4cb04085c54d08decd",
+          "dataset_id": "e4d011c3120e4f1f8cffb1b7b123fab7",
+          "name": "windows-security.log",
+          "raw_sha256": "557bdeb5618fafe895da44d24660fabc321d87b467404061267e9a6c05bbcab0",
+          "bytes": 340655,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.639886+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 231,
+          "accepted": 70,
+          "rejected": 161,
+          "record_root": "c00286ecd08a0a705571e5c819f7627489961da3a07f3f1e7bc4d29f3809d620",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:36:57.806748+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ca3bfe30bcf246d98f3d673c775024a3",
+      "name": "purplesharp_remote_spray_xml",
+      "scenario": "purplesharp_remote_spray_xml",
+      "created_at": "2026-11-25T18:36:57.653402+00:00",
+      "created_by": "integration:operator",
+      "mode": "historical replay",
+      "labels": "unlabelled events; scenario description is not event ground truth",
+      "files": [
+        {
+          "id": "d9b7d018e88f4f4eb4e241b206e9e993",
+          "dataset_id": "ca3bfe30bcf246d98f3d673c775024a3",
+          "name": "windows-security.log",
+          "raw_sha256": "92ab741ca691f9b7308cc684864bee0b0bff1bb1e01440c4ab874a3afa3f4307",
+          "bytes": 292831,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.681402+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 232,
+          "accepted": 107,
+          "rejected": 125,
+          "record_root": "3775f5010cd6ac869cb2a384e3eb959745b0dc53104560ce17957166e622490a",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:37:16.537214+00:00"
+        }
+      ]
+    },
+    {
+      "id": "024688009ae549b1a81fbdebe4b51025",
+      "name": "purplesharp_valid_users_ntlm_xml",
+      "scenario": "purplesharp_valid_users_ntlm_xml",
+      "created_at": "2026-11-25T18:36:57.694405+00:00",
+      "created_by": "integration:operator",
+      "mode": "historical replay",
+      "labels": "unlabelled events; scenario description is not event ground truth",
+      "files": [
+        {
+          "id": "1f2e038b68c2421f8aeb446b3b888b42",
+          "dataset_id": "024688009ae549b1a81fbdebe4b51025",
+          "name": "windows-security.log",
+          "raw_sha256": "e3d316fde69dc39af7cd391f9141329a2693d531facbba30a564683cbc8d941a",
+          "bytes": 172183,
+          "format": "xml",
+          "uploaded_at": "2026-11-25T18:36:57.721742+00:00",
+          "collector": "integration:operator",
+          "adapter_version": "external-v2",
+          "status": "complete",
+          "records": 136,
+          "accepted": 86,
+          "rejected": 50,
+          "record_root": "e8550777fd37d52506892f372978872426225de5dd089ed2beefcf2f5ec3fbcf",
+          "last_error": null,
+          "updated_at": "2026-11-25T18:36:57.878205+00:00"
+        }
+      ]
+    }
+  ],
+  "profiles": {
+    "nmap": {
+      "events": 60611,
+      "actions": {
+        "connection": 60611
+      },
+      "events_over_time": {
+        "2023-10-18T05:00:00Z": 60611
+      },
+      "missing_values": {
+        "user": 60611,
+        "source_ip": 0,
+        "source_host": 60611,
+        "session_id": 60611,
+        "process_name": 60611,
+        "command_line": 60611,
+        "destination_ip": 0,
+        "destination_port": 0,
+        "bytes_out": 0,
+        "domain": 60611
+      },
+      "field_types": {
+        "user": {
+          "NoneType": 60611
+        },
+        "source_ip": {
+          "str": 60611
+        },
+        "source_host": {
+          "NoneType": 60611
+        },
+        "session_id": {
+          "NoneType": 60611
+        },
+        "process_name": {
+          "NoneType": 60611
+        },
+        "command_line": {
+          "NoneType": 60611
+        },
+        "destination_ip": {
+          "str": 60611
+        },
+        "destination_port": {
+          "int": 60611
+        },
+        "bytes_out": {
+          "int": 60611
+        },
+        "domain": {
+          "NoneType": 60611
+        }
+      },
+      "cardinality": {
+        "user": 0,
+        "source_ip": 1,
+        "source_host": 0,
+        "session_id": 0,
+        "process_name": 0,
+        "command_line": 0,
+        "destination_ip": 255,
+        "destination_port": 40978,
+        "bytes_out": 4,
+        "domain": 0
+      },
+      "exact_raw_duplicates": 0,
+      "top_hosts": [
+        [
+          "ip:10.0.1.30",
+          60611
+        ]
+      ],
+      "top_sources": [
+        [
+          "10.0.1.30",
+          60611
+        ]
+      ],
+      "top_destinations": [
+        [
+          "10.0.1.15",
+          60357
+        ],
+        [
+          "10.0.1.88",
+          1
+        ],
+        [
+          "10.0.1.251",
+          1
+        ],
+        [
+          "10.0.1.50",
+          1
+        ],
+        [
+          "10.0.1.105",
+          1
+        ],
+        [
+          "10.0.1.40",
+          1
+        ],
+        [
+          "10.0.1.132",
+          1
+        ],
+        [
+          "10.0.1.126",
+          1
+        ],
+        [
+          "10.0.1.124",
+          1
+        ],
+        [
+          "10.0.1.220",
+          1
+        ],
+        [
+          "10.0.1.112",
+          1
+        ],
+        [
+          "10.0.1.165",
+          1
+        ],
+        [
+          "10.0.1.178",
+          1
+        ],
+        [
+          "10.0.1.91",
+          1
+        ],
+        [
+          "10.0.1.169",
+          1
+        ]
+      ],
+      "authentication_failures": 0,
+      "suspicious_process_events": 0,
+      "repeated_connection_pairs": 16255,
+      "numerical": {
+        "bytes_out": {
+          "count": 60611,
+          "min": 60,
+          "max": 164,
+          "mean": 60.194486149378825,
+          "p50": 60.0,
+          "p95": 60.0,
+          "iqr_outliers": 184
+        },
+        "command_length": {
+          "count": 0,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "iqr_outliers": 0
+        }
+      },
+      "correlations": {
+        "available": true,
+        "fields": [
+          "bytes_out",
+          "packets"
+        ],
+        "records": 60611,
+        "pearson": 0.997476558052585,
+        "interpretation": "Association in recorded flows, not causation or malicious intent"
+      },
+      "labels": {
+        "available": false,
+        "benign": null,
+        "malicious": null
+      },
+      "limitation": "Descriptive statistics of accepted, filtered records; rejected records and source counts are reported separately. A suspicious pattern is not confirmed malicious intent."
+    },
+    "encoded_powershell": {
+      "events": 72,
+      "actions": {
+        "process_start": 72
+      },
+      "events_over_time": {
+        "2021-01-19T13:00:00Z": 64,
+        "2024-03-19T13:00:00Z": 1,
+        "2025-03-24T14:00:00Z": 5,
+        "2025-03-24T15:00:00Z": 2
+      },
+      "missing_values": {
+        "user": 0,
+        "source_ip": 72,
+        "source_host": 72,
+        "session_id": 1,
+        "process_name": 0,
+        "command_line": 0,
+        "destination_ip": 72,
+        "destination_port": 72,
+        "bytes_out": 72,
+        "domain": 72
+      },
+      "field_types": {
+        "user": {
+          "str": 72
+        },
+        "source_ip": {
+          "NoneType": 72
+        },
+        "source_host": {
+          "NoneType": 72
+        },
+        "session_id": {
+          "str": 71,
+          "NoneType": 1
+        },
+        "process_name": {
+          "str": 72
+        },
+        "command_line": {
+          "str": 72
+        },
+        "destination_ip": {
+          "NoneType": 72
+        },
+        "destination_port": {
+          "NoneType": 72
+        },
+        "bytes_out": {
+          "NoneType": 72
+        },
+        "domain": {
+          "NoneType": 72
+        }
+      },
+      "cardinality": {
+        "user": 4,
+        "source_ip": 0,
+        "source_host": 0,
+        "session_id": 3,
+        "process_name": 9,
+        "command_line": 13,
+        "destination_ip": 0,
+        "destination_port": 0,
+        "bytes_out": 0,
+        "domain": 0
+      },
+      "exact_raw_duplicates": 3,
+      "top_hosts": [
+        [
+          "win-dc-397.attackrange.local",
+          64
+        ],
+        [
+          "ar-win-3",
+          7
+        ],
+        [
+          "ar-win",
+          1
+        ]
+      ],
+      "top_sources": [],
+      "top_destinations": [],
+      "authentication_failures": 0,
+      "suspicious_process_events": 5,
+      "repeated_connection_pairs": 0,
+      "numerical": {
+        "bytes_out": {
+          "count": 0,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "iqr_outliers": 0
+        },
+        "command_length": {
+          "count": 72,
+          "min": 60,
+          "max": 2687,
+          "mean": 219.875,
+          "p50": 69.0,
+          "p95": 1394.5000000000066,
+          "iqr_outliers": 8
+        }
+      },
+      "correlations": {
+        "available": false,
+        "reason": "Insufficient nonconstant paired flow byte/packet measurements"
+      },
+      "labels": {
+        "available": false,
+        "benign": null,
+        "malicious": null
+      },
+      "limitation": "Descriptive statistics of accepted, filtered records; rejected records and source counts are reported separately. A suspicious pattern is not confirmed malicious intent."
+    },
+    "dnsadmins_member_added": {
+      "events": 70,
+      "actions": {
+        "process_start": 51,
+        "login_success": 18,
+        "privilege_granted": 1
+      },
+      "events_over_time": {
+        "2023-04-06T18:00:00Z": 70
+      },
+      "missing_values": {
+        "user": 0,
+        "source_ip": 52,
+        "source_host": 70,
+        "session_id": 16,
+        "process_name": 19,
+        "command_line": 19,
+        "destination_ip": 70,
+        "destination_port": 70,
+        "bytes_out": 70,
+        "domain": 70
+      },
+      "field_types": {
+        "user": {
+          "str": 70
+        },
+        "source_ip": {
+          "NoneType": 52,
+          "str": 18
+        },
+        "source_host": {
+          "NoneType": 70
+        },
+        "session_id": {
+          "str": 54,
+          "NoneType": 16
+        },
+        "process_name": {
+          "str": 51,
+          "NoneType": 19
+        },
+        "command_line": {
+          "str": 51,
+          "NoneType": 19
+        },
+        "destination_ip": {
+          "NoneType": 70
+        },
+        "destination_port": {
+          "NoneType": 70
+        },
+        "bytes_out": {
+          "NoneType": 70
+        },
+        "domain": {
+          "NoneType": 70
+        }
+      },
+      "cardinality": {
+        "user": 6,
+        "source_ip": 4,
+        "source_host": 0,
+        "session_id": 20,
+        "process_name": 7,
+        "command_line": 10,
+        "destination_ip": 0,
+        "destination_port": 0,
+        "bytes_out": 0,
+        "domain": 0
+      },
+      "exact_raw_duplicates": 0,
+      "top_hosts": [
+        [
+          "ar-win-dc.attackrange.local",
+          39
+        ],
+        [
+          "ar-win-2.attackrange.local",
+          31
+        ]
+      ],
+      "top_sources": [
+        [
+          "::1",
+          6
+        ],
+        [
+          "fe80::ccd8:364c:b6d:dab2",
+          6
+        ],
+        [
+          "10.0.1.15",
+          4
+        ],
+        [
+          "10.0.1.14",
+          2
+        ]
+      ],
+      "top_destinations": [],
+      "authentication_failures": 0,
+      "suspicious_process_events": 0,
+      "repeated_connection_pairs": 0,
+      "numerical": {
+        "bytes_out": {
+          "count": 0,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "iqr_outliers": 0
+        },
+        "command_length": {
+          "count": 51,
+          "min": 13,
+          "max": 75,
+          "mean": 63.84313725490196,
+          "p50": 69.0,
+          "p95": 75.0,
+          "iqr_outliers": 6
+        }
+      },
+      "correlations": {
+        "available": false,
+        "reason": "Insufficient nonconstant paired flow byte/packet measurements"
+      },
+      "labels": {
+        "available": false,
+        "benign": null,
+        "malicious": null
+      },
+      "limitation": "Descriptive statistics of accepted, filtered records; rejected records and source counts are reported separately. A suspicious pattern is not confirmed malicious intent."
+    },
+    "purplesharp_remote_spray_xml": {
+      "events": 107,
+      "actions": {
+        "login_success": 21,
+        "process_start": 36,
+        "login_failed": 50
+      },
+      "events_over_time": {
+        "2022-09-08T21:00:00Z": 107
+      },
+      "missing_values": {
+        "user": 0,
+        "source_ip": 36,
+        "source_host": 107,
+        "session_id": 86,
+        "process_name": 71,
+        "command_line": 71,
+        "destination_ip": 107,
+        "destination_port": 107,
+        "bytes_out": 107,
+        "domain": 107
+      },
+      "field_types": {
+        "user": {
+          "str": 107
+        },
+        "source_ip": {
+          "str": 71,
+          "NoneType": 36
+        },
+        "source_host": {
+          "NoneType": 107
+        },
+        "session_id": {
+          "str": 21,
+          "NoneType": 86
+        },
+        "process_name": {
+          "NoneType": 71,
+          "str": 36
+        },
+        "command_line": {
+          "NoneType": 71,
+          "str": 36
+        },
+        "destination_ip": {
+          "NoneType": 107
+        },
+        "destination_port": {
+          "NoneType": 107
+        },
+        "bytes_out": {
+          "NoneType": 107
+        },
+        "domain": {
+          "NoneType": 107
+        }
+      },
+      "cardinality": {
+        "user": 54,
+        "source_ip": 4,
+        "source_host": 0,
+        "session_id": 21,
+        "process_name": 7,
+        "command_line": 8,
+        "destination_ip": 0,
+        "destination_port": 0,
+        "bytes_out": 0,
+        "domain": 0
+      },
+      "exact_raw_duplicates": 0,
+      "top_hosts": [
+        [
+          "win-dc-mvelazco-02713-392.attackrange.local",
+          71
+        ],
+        [
+          "win-host-mvelazco-02713-447.attackrange.local",
+          36
+        ]
+      ],
+      "top_sources": [
+        [
+          "10.0.1.15",
+          54
+        ],
+        [
+          "::1",
+          7
+        ],
+        [
+          "10.0.1.14",
+          6
+        ],
+        [
+          "fe80::ac51:1fb3:8580:8818",
+          4
+        ]
+      ],
+      "top_destinations": [],
+      "authentication_failures": 50,
+      "suspicious_process_events": 0,
+      "repeated_connection_pairs": 0,
+      "numerical": {
+        "bytes_out": {
+          "count": 0,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "iqr_outliers": 0
+        },
+        "command_length": {
+          "count": 36,
+          "min": 29,
+          "max": 75,
+          "mean": 67.75,
+          "p50": 69.0,
+          "p95": 75.0,
+          "iqr_outliers": 1
+        }
+      },
+      "correlations": {
+        "available": false,
+        "reason": "Insufficient nonconstant paired flow byte/packet measurements"
+      },
+      "labels": {
+        "available": false,
+        "benign": null,
+        "malicious": null
+      },
+      "limitation": "Descriptive statistics of accepted, filtered records; rejected records and source counts are reported separately. A suspicious pattern is not confirmed malicious intent."
+    },
+    "purplesharp_valid_users_ntlm_xml": {
+      "events": 86,
+      "actions": {
+        "process_start": 36,
+        "login_failed": 50
+      },
+      "events_over_time": {
+        "2022-09-08T17:00:00Z": 86
+      },
+      "missing_values": {
+        "user": 0,
+        "source_ip": 86,
+        "source_host": 36,
+        "session_id": 86,
+        "process_name": 50,
+        "command_line": 50,
+        "destination_ip": 86,
+        "destination_port": 86,
+        "bytes_out": 86,
+        "domain": 86
+      },
+      "field_types": {
+        "user": {
+          "str": 86
+        },
+        "source_ip": {
+          "NoneType": 86
+        },
+        "source_host": {
+          "NoneType": 36,
+          "str": 50
+        },
+        "session_id": {
+          "NoneType": 86
+        },
+        "process_name": {
+          "str": 36,
+          "NoneType": 50
+        },
+        "command_line": {
+          "str": 36,
+          "NoneType": 50
+        },
+        "destination_ip": {
+          "NoneType": 86
+        },
+        "destination_port": {
+          "NoneType": 86
+        },
+        "bytes_out": {
+          "NoneType": 86
+        },
+        "domain": {
+          "NoneType": 86
+        }
+      },
+      "cardinality": {
+        "user": 52,
+        "source_ip": 0,
+        "source_host": 1,
+        "session_id": 0,
+        "process_name": 7,
+        "command_line": 8,
+        "destination_ip": 0,
+        "destination_port": 0,
+        "bytes_out": 0,
+        "domain": 0
+      },
+      "exact_raw_duplicates": 0,
+      "top_hosts": [
+        [
+          "win-host-mvelazco-02713-447.attackrange.local",
+          86
+        ]
+      ],
+      "top_sources": [],
+      "top_destinations": [],
+      "authentication_failures": 50,
+      "suspicious_process_events": 0,
+      "repeated_connection_pairs": 0,
+      "numerical": {
+        "bytes_out": {
+          "count": 0,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "iqr_outliers": 0
+        },
+        "command_length": {
+          "count": 36,
+          "min": 28,
+          "max": 75,
+          "mean": 67.72222222222223,
+          "p50": 69.0,
+          "p95": 75.0,
+          "iqr_outliers": 1
+        }
+      },
+      "correlations": {
+        "available": false,
+        "reason": "Insufficient nonconstant paired flow byte/packet measurements"
+      },
+      "labels": {
+        "available": false,
+        "benign": null,
+        "malicious": null
+      },
+      "limitation": "Descriptive statistics of accepted, filtered records; rejected records and source counts are reported separately. A suspicious pattern is not confirmed malicious intent."
+    }
+  },
+  "replay": {
+    "nmap": {
+      "dataset_id": "4c756bd1e4f6486c85ac22f6e35784ad",
+      "events": 60611,
+      "exact_duplicates_excluded_from_detection": 0,
+      "incidents": 4,
+      "incident_ids": [
+        "2f1ee4ab72a0a98834df9d567acba4e986aeeb680243cf1ca526ab4008e0e313",
+        "bb47d477049d0110e7dba106f47fc5bc4ebffec7cb4c8aaa4e2a52d804b73257",
+        "de0d9d9c4c4a442f73eca3916013203101e54eb362f3ced1ffd4d7f0c6b5b49c",
+        "038195838c6ef5d98488f5f098c4ef7077c165ba88e479f4c053ba3705604eb1"
+      ],
+      "mode": "historical replay"
+    },
+    "encoded_powershell": {
+      "dataset_id": "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+      "events": 69,
+      "exact_duplicates_excluded_from_detection": 3,
+      "incidents": 3,
+      "incident_ids": [
+        "ac2478153a1fc480605f96e2b233c60b7b4dfac703a79ba02a1d1c2ca2bd16de",
+        "77c61367f20ddc05ea7af54d3d3d8ce5b44c4eda38cbee4b6c4d13015cd0b119",
+        "1760ebbef9844061a33ed5dfcb8a23517df7bab21583e7f45365fcc204aa82b1"
+      ],
+      "mode": "historical replay"
+    },
+    "dnsadmins_member_added": {
+      "dataset_id": "e4d011c3120e4f1f8cffb1b7b123fab7",
+      "events": 70,
+      "exact_duplicates_excluded_from_detection": 0,
+      "incidents": 1,
+      "incident_ids": [
+        "817993aee7060bb875aa9c1bb92609420008a041d90356903d22e8bf2f5163d8"
+      ],
+      "mode": "historical replay"
+    },
+    "purplesharp_remote_spray_xml": {
+      "dataset_id": "ca3bfe30bcf246d98f3d673c775024a3",
+      "events": 107,
+      "exact_duplicates_excluded_from_detection": 0,
+      "incidents": 1,
+      "incident_ids": [
+        "e3f91151564ff99ea90b617485bc830135ce9d64bdd875a02bf24aeb5b35b724"
+      ],
+      "mode": "historical replay"
+    },
+    "purplesharp_valid_users_ntlm_xml": {
+      "dataset_id": "024688009ae549b1a81fbdebe4b51025",
+      "events": 86,
+      "exact_duplicates_excluded_from_detection": 0,
+      "incidents": 1,
+      "incident_ids": [
+        "cc248627096946e26c74725beec432618b52f3b5718361a466b0c73e756d1598"
+      ],
+      "mode": "historical replay"
+    }
+  },
+  "experiment": {
+    "id": "0d36f383a7a74a61a5c227a8e1622563",
+    "training": [
+      "64f8fa91ebd941a7b08e4b0da9ac9ef5",
+      "024688009ae549b1a81fbdebe4b51025"
+    ],
+    "validation": [
+      "ca3bfe30bcf246d98f3d673c775024a3",
+      "4c756bd1e4f6486c85ac22f6e35784ad",
+      "e4d011c3120e4f1f8cffb1b7b123fab7"
+    ],
+    "created_by": "integration:trainer",
+    "created_at": "2026-11-25T18:38:52.527256+00:00",
+    "status": "complete",
+    "purpose": "Unsupervised research; no event labels",
+    "selection": "Compare fixed standard-z and robust-MAD baselines; no supervised hyperparameter search",
+    "seed": 7103,
+    "blind_test": false,
+    "started_at": "2026-11-25T18:38:52.540256+00:00",
+    "finished_at": "2026-11-25T18:39:22.751650+00:00",
+    "models": [
+      "7a3da2ad955da57b4da6ce0fa2c11e88735e1852b63e07f62b2cc5b603c5025b",
+      "c9500b3f2b20b1b4a584fdfd840b936b88d2ebb953376c70644d10e79e60e5d1"
+    ],
+    "training_records": 155,
+    "validation_records": 60788,
+    "dataset_roots": {
+      "64f8fa91ebd941a7b08e4b0da9ac9ef5": [
+        {
+          "id": "f830435fdb2e4709aad4a6fcf2d75432",
+          "sha256": "9200692ad74037b5234fe6f7da733d3e416b0ea8bb7f6d8ebb5bd16fc39b8b22",
+          "record_root": "bea9fd180512f97bb67f0a601b9ba894493d98065edc6a2c06fba35b4bc05ef9"
+        },
+        {
+          "id": "e904a7916dc840deb676530a80d2b971",
+          "sha256": "0324ee4e5f2cb4c761e10862808c37a046097a2ad800d034490e3980c3e86dec",
+          "record_root": "48760e87f1985371ae66fbc485d1159a9a3a600ca960671d689c49f9b7df7bb2"
+        },
+        {
+          "id": "4ba9e71c2c454220a151366c643b9b71",
+          "sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+          "record_root": "f58c48e95a3025dee30a5795632993fec5be1db59b932267fbe10454f611b597"
+        },
+        {
+          "id": "d388a00a0d004d2ba6b4c0fdcc19271e",
+          "sha256": "b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05",
+          "record_root": "57020095f83b170388ba95271be96ea3bd16c6f03aeb622d0b6ba0d5b1d11b3b"
+        }
+      ],
+      "024688009ae549b1a81fbdebe4b51025": [
+        {
+          "id": "1f2e038b68c2421f8aeb446b3b888b42",
+          "sha256": "e3d316fde69dc39af7cd391f9141329a2693d531facbba30a564683cbc8d941a",
+          "record_root": "e8550777fd37d52506892f372978872426225de5dd089ed2beefcf2f5ec3fbcf"
+        }
+      ],
+      "ca3bfe30bcf246d98f3d673c775024a3": [
+        {
+          "id": "d9b7d018e88f4f4eb4e241b206e9e993",
+          "sha256": "92ab741ca691f9b7308cc684864bee0b0bff1bb1e01440c4ab874a3afa3f4307",
+          "record_root": "3775f5010cd6ac869cb2a384e3eb959745b0dc53104560ce17957166e622490a"
+        }
+      ],
+      "4c756bd1e4f6486c85ac22f6e35784ad": [
+        {
+          "id": "bf07e38df6f2431f81b562b3fda0a965",
+          "sha256": "14550c40b75de0cc19a0a922fb0b183f04ddabb68c5defa3bb12c09bbd7215ad",
+          "record_root": "18412bdd2415742805e1764ee9cf9aacd301d260674bf3d7f856da8b6d5df2c8"
+        },
+        {
+          "id": "6fe542a5209a4c3fa02237fe15b3dcb5",
+          "sha256": "870c9b484d18c12ec01856ba49191815b08182a35b786299877f8db0ac6a516d",
+          "record_root": "c8f3c5d8d92e73020e4edd7a9737865ad34143e40861f0dfa0a1e0ec3969bb7c"
+        }
+      ],
+      "e4d011c3120e4f1f8cffb1b7b123fab7": [
+        {
+          "id": "00f193773f114e4cb04085c54d08decd",
+          "sha256": "557bdeb5618fafe895da44d24660fabc321d87b467404061267e9a6c05bbcab0",
+          "record_root": "c00286ecd08a0a705571e5c819f7627489961da3a07f3f1e7bc4d29f3809d620"
+        }
+      ]
+    },
+    "limitations": [
+      "No event-level ground truth or independent benign baseline",
+      "Only five known scenario groups in supplied data",
+      "Validation scenario identities are operator-supplied; related infrastructure may still leak",
+      "No independent blind test, confidence interval or generalization claim",
+      "Fixed training-only 99th-percentile threshold; no accuracy-based model selection"
+    ]
+  },
+  "models": [
+    {
+      "id": "7a3da2ad955da57b4da6ce0fa2c11e88735e1852b63e07f62b2cc5b603c5025b",
+      "experiment_id": "0d36f383a7a74a61a5c227a8e1622563",
+      "trained_by": "integration:trainer",
+      "created_at": "2026-11-25T18:39:21.398556+00:00",
+      "model": {
+        "algorithm": "standard_z",
+        "feature_version": "causal-v1",
+        "categories": [
+          "login_failed",
+          "process_start"
+        ],
+        "center": [
+          0.0,
+          2.9364647462287667,
+          2.5440274787267163,
+          1.160854012990759,
+          0.0,
+          2.06165778589756,
+          -0.7083351109536773,
+          -0.5398236025497215,
+          1.0,
+          0.0,
+          0.3225806451612903,
+          0.6774193548387096,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.074120030909738,
+          1.0,
+          1.5952577929975533,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "threshold": 2.0995276364272195,
+        "config": {
+          "threshold_quantile": 0.99,
+          "scale_floor": 1.0,
+          "window_seconds": 60,
+          "seed": 7103
+        },
+        "preprocessing": "Missing numerical values map to zero with explicit missing-identity flags; log1p count/size features; training-only categories/scales. Identifiers and command text are not model inputs.",
+        "training_feature_ranges": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.330733340286331
+          ],
+          [
+            1.0986122886681098,
+            4.065571340554209
+          ],
+          [
+            0.0,
+            3.9179637936169995
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0986122886681098,
+            2.302585092994046
+          ],
+          [
+            -0.9732421365467661,
+            -0.34748220074564984
+          ],
+          [
+            -0.9376865786604477,
+            -0.22978185318318495
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "training_score_distribution": {
+          "count": 155,
+          "min": 0.727690545118396,
+          "max": 2.3914179900373025,
+          "mean": 1.0995183194169476,
+          "p50": 0.727690545118396,
+          "p95": 1.737005537222169,
+          "iqr_outliers": 0
+        }
+      },
+      "model_sha256": "e71c5602e1d909aba969a130ff7324d4e85da1d2bd8ac93f6a3a85c5eb71b612",
+      "dataset_roots": {
+        "64f8fa91ebd941a7b08e4b0da9ac9ef5": [
+          {
+            "id": "f830435fdb2e4709aad4a6fcf2d75432",
+            "sha256": "9200692ad74037b5234fe6f7da733d3e416b0ea8bb7f6d8ebb5bd16fc39b8b22",
+            "record_root": "bea9fd180512f97bb67f0a601b9ba894493d98065edc6a2c06fba35b4bc05ef9"
+          },
+          {
+            "id": "e904a7916dc840deb676530a80d2b971",
+            "sha256": "0324ee4e5f2cb4c761e10862808c37a046097a2ad800d034490e3980c3e86dec",
+            "record_root": "48760e87f1985371ae66fbc485d1159a9a3a600ca960671d689c49f9b7df7bb2"
+          },
+          {
+            "id": "4ba9e71c2c454220a151366c643b9b71",
+            "sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+            "record_root": "f58c48e95a3025dee30a5795632993fec5be1db59b932267fbe10454f611b597"
+          },
+          {
+            "id": "d388a00a0d004d2ba6b4c0fdcc19271e",
+            "sha256": "b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05",
+            "record_root": "57020095f83b170388ba95271be96ea3bd16c6f03aeb622d0b6ba0d5b1d11b3b"
+          }
+        ],
+        "024688009ae549b1a81fbdebe4b51025": [
+          {
+            "id": "1f2e038b68c2421f8aeb446b3b888b42",
+            "sha256": "e3d316fde69dc39af7cd391f9141329a2693d531facbba30a564683cbc8d941a",
+            "record_root": "e8550777fd37d52506892f372978872426225de5dd089ed2beefcf2f5ec3fbcf"
+          }
+        ],
+        "ca3bfe30bcf246d98f3d673c775024a3": [
+          {
+            "id": "d9b7d018e88f4f4eb4e241b206e9e993",
+            "sha256": "92ab741ca691f9b7308cc684864bee0b0bff1bb1e01440c4ab874a3afa3f4307",
+            "record_root": "3775f5010cd6ac869cb2a384e3eb959745b0dc53104560ce17957166e622490a"
+          }
+        ],
+        "4c756bd1e4f6486c85ac22f6e35784ad": [
+          {
+            "id": "bf07e38df6f2431f81b562b3fda0a965",
+            "sha256": "14550c40b75de0cc19a0a922fb0b183f04ddabb68c5defa3bb12c09bbd7215ad",
+            "record_root": "18412bdd2415742805e1764ee9cf9aacd301d260674bf3d7f856da8b6d5df2c8"
+          },
+          {
+            "id": "6fe542a5209a4c3fa02237fe15b3dcb5",
+            "sha256": "870c9b484d18c12ec01856ba49191815b08182a35b786299877f8db0ac6a516d",
+            "record_root": "c8f3c5d8d92e73020e4edd7a9737865ad34143e40861f0dfa0a1e0ec3969bb7c"
+          }
+        ],
+        "e4d011c3120e4f1f8cffb1b7b123fab7": [
+          {
+            "id": "00f193773f114e4cb04085c54d08decd",
+            "sha256": "557bdeb5618fafe895da44d24660fabc321d87b467404061267e9a6c05bbcab0",
+            "record_root": "c00286ecd08a0a705571e5c819f7627489961da3a07f3f1e7bc4d29f3809d620"
+          }
+        ]
+      },
+      "training_report": {
+        "records": 155,
+        "anomalies": 2,
+        "alert_fraction": 0.012903225806451613,
+        "score_distribution": {
+          "count": 155,
+          "min": 0.727690545118396,
+          "max": 2.3914179900373025,
+          "mean": 1.0995183194169476,
+          "p50": 0.727690545118396,
+          "p95": 1.737005537222169,
+          "iqr_outliers": 0
+        },
+        "inference_seconds": 0.0014247000217437744,
+        "milliseconds_per_record": 0.009191613043508223,
+        "unknown_action_fraction": 0.0,
+        "feature_outside_training_p05_p95_fraction": [
+          0.0,
+          0.03870967741935484,
+          0.0967741935483871,
+          0.05161290322580645,
+          0.0,
+          0.04516129032258064,
+          0.1032258064516129,
+          0.1032258064516129,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+      },
+      "validation_report": {
+        "records": 60788,
+        "anomalies": 60611,
+        "alert_fraction": 0.9970882411002171,
+        "score_distribution": {
+          "count": 60788,
+          "min": 0.7302064596268201,
+          "max": 10.359011860517029,
+          "mean": 9.506756914971895,
+          "p50": 9.930129483482549,
+          "p95": 10.266693870401006,
+          "iqr_outliers": 3270
+        },
+        "inference_seconds": 0.6710130000137724,
+        "milliseconds_per_record": 0.011038576692994875,
+        "unknown_action_fraction": 0.9977462657103375,
+        "feature_outside_training_p05_p95_fraction": [
+          0.9970882411002171,
+          0.0,
+          0.995196420346121,
+          3.290123050602092e-05,
+          0.9970882411002171,
+          0.9987662038560242,
+          0.9982397841679279,
+          1.0,
+          0.9985523458577351,
+          0.9970882411002171,
+          0.0,
+          0.0,
+          0.9977462657103375
+        ],
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+      },
+      "feature_version": "causal-v1",
+      "status": "candidate",
+      "promotion_scope": "Analyst research scoring only; no containment or maliciousness probability"
+    },
+    {
+      "id": "c9500b3f2b20b1b4a584fdfd840b936b88d2ebb953376c70644d10e79e60e5d1",
+      "experiment_id": "0d36f383a7a74a61a5c227a8e1622563",
+      "trained_by": "integration:trainer",
+      "created_at": "2026-11-25T18:39:22.712557+00:00",
+      "model": {
+        "algorithm": "robust_mad",
+        "feature_version": "causal-v1",
+        "categories": [
+          "login_failed",
+          "process_start"
+        ],
+        "center": [
+          0.0,
+          4.189654742026425,
+          2.1972245773362196,
+          0.0,
+          0.0,
+          2.1972245773362196,
+          -0.9710608227029767,
+          -0.23883232321320752,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "threshold": 4.189654742026425,
+        "config": {
+          "threshold_quantile": 0.99,
+          "scale_floor": 1.0,
+          "window_seconds": 60,
+          "seed": 7103
+        },
+        "preprocessing": "Missing numerical values map to zero with explicit missing-identity flags; log1p count/size features; training-only categories/scales. Identifiers and command text are not model inputs.",
+        "training_feature_ranges": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.330733340286331
+          ],
+          [
+            1.0986122886681098,
+            4.065571340554209
+          ],
+          [
+            0.0,
+            3.9179637936169995
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0986122886681098,
+            2.302585092994046
+          ],
+          [
+            -0.9732421365467661,
+            -0.34748220074564984
+          ],
+          [
+            -0.9376865786604477,
+            -0.22978185318318495
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "training_score_distribution": {
+          "count": 155,
+          "min": 0.004231082604956721,
+          "max": 4.189654742026425,
+          "mean": 1.9588594350931126,
+          "p50": 0.6988204892095164,
+          "p95": 4.189654742026425,
+          "iqr_outliers": 0
+        }
+      },
+      "model_sha256": "a0d7b3ecf7ec01ec08c0ef02ddbeba3a2c9d2723d50def09bf4f412bf9d873a3",
+      "dataset_roots": {
+        "64f8fa91ebd941a7b08e4b0da9ac9ef5": [
+          {
+            "id": "f830435fdb2e4709aad4a6fcf2d75432",
+            "sha256": "9200692ad74037b5234fe6f7da733d3e416b0ea8bb7f6d8ebb5bd16fc39b8b22",
+            "record_root": "bea9fd180512f97bb67f0a601b9ba894493d98065edc6a2c06fba35b4bc05ef9"
+          },
+          {
+            "id": "e904a7916dc840deb676530a80d2b971",
+            "sha256": "0324ee4e5f2cb4c761e10862808c37a046097a2ad800d034490e3980c3e86dec",
+            "record_root": "48760e87f1985371ae66fbc485d1159a9a3a600ca960671d689c49f9b7df7bb2"
+          },
+          {
+            "id": "4ba9e71c2c454220a151366c643b9b71",
+            "sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+            "record_root": "f58c48e95a3025dee30a5795632993fec5be1db59b932267fbe10454f611b597"
+          },
+          {
+            "id": "d388a00a0d004d2ba6b4c0fdcc19271e",
+            "sha256": "b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05",
+            "record_root": "57020095f83b170388ba95271be96ea3bd16c6f03aeb622d0b6ba0d5b1d11b3b"
+          }
+        ],
+        "024688009ae549b1a81fbdebe4b51025": [
+          {
+            "id": "1f2e038b68c2421f8aeb446b3b888b42",
+            "sha256": "e3d316fde69dc39af7cd391f9141329a2693d531facbba30a564683cbc8d941a",
+            "record_root": "e8550777fd37d52506892f372978872426225de5dd089ed2beefcf2f5ec3fbcf"
+          }
+        ],
+        "ca3bfe30bcf246d98f3d673c775024a3": [
+          {
+            "id": "d9b7d018e88f4f4eb4e241b206e9e993",
+            "sha256": "92ab741ca691f9b7308cc684864bee0b0bff1bb1e01440c4ab874a3afa3f4307",
+            "record_root": "3775f5010cd6ac869cb2a384e3eb959745b0dc53104560ce17957166e622490a"
+          }
+        ],
+        "4c756bd1e4f6486c85ac22f6e35784ad": [
+          {
+            "id": "bf07e38df6f2431f81b562b3fda0a965",
+            "sha256": "14550c40b75de0cc19a0a922fb0b183f04ddabb68c5defa3bb12c09bbd7215ad",
+            "record_root": "18412bdd2415742805e1764ee9cf9aacd301d260674bf3d7f856da8b6d5df2c8"
+          },
+          {
+            "id": "6fe542a5209a4c3fa02237fe15b3dcb5",
+            "sha256": "870c9b484d18c12ec01856ba49191815b08182a35b786299877f8db0ac6a516d",
+            "record_root": "c8f3c5d8d92e73020e4edd7a9737865ad34143e40861f0dfa0a1e0ec3969bb7c"
+          }
+        ],
+        "e4d011c3120e4f1f8cffb1b7b123fab7": [
+          {
+            "id": "00f193773f114e4cb04085c54d08decd",
+            "sha256": "557bdeb5618fafe895da44d24660fabc321d87b467404061267e9a6c05bbcab0",
+            "record_root": "c00286ecd08a0a705571e5c819f7627489961da3a07f3f1e7bc4d29f3809d620"
+          }
+        ]
+      },
+      "training_report": {
+        "records": 155,
+        "anomalies": 0,
+        "alert_fraction": 0.0,
+        "score_distribution": {
+          "count": 155,
+          "min": 0.004231082604956721,
+          "max": 4.189654742026425,
+          "mean": 1.9588594350931126,
+          "p50": 0.6988204892095164,
+          "p95": 4.189654742026425,
+          "iqr_outliers": 0
+        },
+        "inference_seconds": 0.0016813999973237514,
+        "milliseconds_per_record": 0.010847741918217751,
+        "unknown_action_fraction": 0.0,
+        "feature_outside_training_p05_p95_fraction": [
+          0.0,
+          0.03870967741935484,
+          0.0967741935483871,
+          0.05161290322580645,
+          0.0,
+          0.04516129032258064,
+          0.1032258064516129,
+          0.1032258064516129,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+      },
+      "validation_report": {
+        "records": 60788,
+        "anomalies": 60292,
+        "alert_fraction": 0.9918404948345068,
+        "score_distribution": {
+          "count": 60788,
+          "min": 0.42611498744212445,
+          "max": 10.359011860517029,
+          "mean": 9.510190687435129,
+          "p50": 9.930129483482549,
+          "p95": 10.266693870401006,
+          "iqr_outliers": 3270
+        },
+        "inference_seconds": 0.7548516999813728,
+        "milliseconds_per_record": 0.012417774889474448,
+        "unknown_action_fraction": 0.9977462657103375,
+        "feature_outside_training_p05_p95_fraction": [
+          0.9970882411002171,
+          0.0,
+          0.995196420346121,
+          3.290123050602092e-05,
+          0.9970882411002171,
+          0.9987662038560242,
+          0.9982397841679279,
+          1.0,
+          0.9985523458577351,
+          0.9970882411002171,
+          0.0,
+          0.0,
+          0.9977462657103375
+        ],
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+      },
+      "feature_version": "causal-v1",
+      "status": "candidate",
+      "promotion_scope": "Analyst research scoring only; no containment or maliciousness probability"
+    }
+  ],
+  "ingestion_seconds": 19.32993270002771,
+  "committed_batches": 70,
+  "integrity": {
+    "valid": true,
+    "errors": [],
+    "evidence_count": 0,
+    "checkpoint": {
+      "sequence": 102,
+      "digest": "ee40c79063346222b622b80ae44bc1b5620c40397662bf9abf444f57588ca91f"
+    }
+  },
+  "registry_activation_and_rollback_verified": true,
+  "scope": "Local SQLite integration using actual external logs; no public deployment or supervised benchmark claim"
+}

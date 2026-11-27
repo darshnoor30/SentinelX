@@ -1,0 +1,14 @@
+{
+  "SX_TENANT_ID": "org-alpha",
+  "SX_DOMAIN": "replace-with-your-domain.invalid",
+  "SX_SECRET_DIR": "/srv/sentinelx/org-alpha/secrets",
+  "OIDC_ISSUER": "https://replace-with-organization-issuer.invalid",
+  "OIDC_CLIENT_ID": "",
+  "OIDC_EMAIL_DOMAIN": "",
+  "OIDC_ALLOWED_GROUP": "",
+  "API_IMAGE": "",
+  "CONSOLE_IMAGE": "",
+  "POSTGRES_IMAGE": "",
+  "CADDY_IMAGE": "",
+  "OIDC_PROXY_IMAGE": ""
+}

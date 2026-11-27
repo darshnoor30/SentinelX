@@ -1,0 +1,44 @@
+const {chromium}=require('playwright');
+const {spawn}=require('node:child_process');
+const {randomBytes}=require('node:crypto');
+const {mkdirSync,writeFileSync}=require('node:fs');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../..');
+const temp=process.env.SX_TEST_WORK||path.join(root,'.test-work');
+mkdirSync(temp,{recursive:true});
+const token=randomBytes(32).toString('hex');
+const apiPort=process.env.SX_TEST_API_PORT||'18080',uiPort=process.env.SX_TEST_UI_PORT||'3000';
+const apiUrl='http://127.0.0.1:'+apiPort,uiUrl='http://127.0.0.1:'+uiPort;
+const environment={...process.env,NEXT_TELEMETRY_DISABLED:'1',API_URL:apiUrl};
+const api=spawn(process.env.SX_PYTHON||'python',['-m','uvicorn','sentinelx.api:create_app','--factory','--host','127.0.0.1','--port',apiPort],{cwd:path.join(root,'backend'),windowsHide:true,env:{...environment,DATABASE_URL:'sqlite:///'+path.join(temp,'browser-'+Date.now()+'.db').replaceAll('\\','/'),SX_ADMIN_TOKEN:token,SX_VIEWER_TOKEN:randomBytes(32).toString('hex'),SX_ANALYST_TOKEN:randomBytes(32).toString('hex')},stdio:'pipe'});
+const ui=spawn(process.execPath,[path.join(root,'frontend/node_modules/next/dist/bin/next'),process.env.SX_TEST_DEV?'dev':'start','--hostname','127.0.0.1','--port',uiPort],{cwd:path.join(root,'frontend'),windowsHide:true,env:environment,stdio:'pipe'});
+let logs='';for(const child of [api,ui]){child.stdout.on('data',d=>logs+=d);child.stderr.on('data',d=>logs+=d);child.on('error',e=>logs+=e.message);}
+async function ready(url){for(let i=0;i<90;i++){if(api.exitCode!==null||ui.exitCode!==null)throw Error('Test server exited: '+logs);try{if((await fetch(url)).ok)return}catch{}await new Promise(r=>setTimeout(r,500))}throw Error('Server not ready: '+url+'\n'+logs)}
+(async()=>{let browser;const results=[];try{
+ await ready(apiUrl+'/health');await ready(uiUrl);
+ browser=await chromium.launch({headless:true,...(process.env.SX_BROWSER_CHANNEL?{channel:process.env.SX_BROWSER_CHANNEL}:{})});
+ const page=await browser.newPage({viewport:{width:1500,height:1000},deviceScaleFactor:2});
+ page.setDefaultTimeout(30000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const tab=name=>page.getByRole('button',{name,exact:true}).click();
+ await page.goto(uiUrl);await page.getByLabel('Access token').fill(token);await tab('Connect / refresh');
+ await page.getByText('No incidents yet. Run the detection lab.').waitFor();results.push('Authenticated empty state');
+ await tab('Detection lab');await tab('Run multisource exercise');await page.getByText('All scenario expectations passed',{exact:false}).waitFor();
+ assert.equal(await page.locator('.rule-library article').count(),9);results.push('Seventeen persisted scenarios and nine-rule catalog');
+ await tab('Investigation');await page.locator('.incident').filter({hasText:'Credential-to-execution sequence'}).click();
+ assert.equal(await page.locator('.hypotheses article').count(),3);
+ await page.locator('.graph-scroll g').first().click();await page.locator('.graph-selection .ref').first().click();
+ await page.getByRole('heading',{name:'Original source record'}).waitFor();assert.match(await page.locator('.detail').innerText(),/login_failed|login_success|process_start/);
+ results.push('Session-linked incident, interactive graph and original evidence');
+ await tab('Close');await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:path.join(root,'reports/console-desktop-v2.png')});
+ await tab('Investigation context');await page.getByLabel('reference',{exact:true}).fill('APPROVED-LAB-CHANGE-001');await page.getByLabel('user',{exact:true}).fill('alex');await page.getByLabel('asset id',{exact:true}).fill('lab-host');await page.getByLabel('reason',{exact:true}).fill('Independent test ticket reviewed against this full time window');await tab('Save attestation & reassess');await page.getByRole('heading',{name:'Recorded result'}).waitFor();
+ await tab('Investigation');await page.locator('.incident').filter({hasText:'Credential-to-execution sequence'}).click();await page.getByText('supported by analyst-attested authorization',{exact:true}).waitFor();results.push('Scoped analyst attestation changes hypothesis assessment');
+ await tab('Rule regression');await tab('Save candidate & rerun fixtures');await page.getByText('Regression detected — candidate requires revision',{exact:true}).waitFor();results.push('Readable baseline/candidate regression and blocked eligibility');
+ await page.locator('main').screenshot({path:path.join(root,'reports/regression-v2.png')});
+ await tab('Administration');await page.getByLabel('New username',{exact:true}).fill('browser-admin');await page.getByLabel('New password (at least 12 characters)',{exact:true}).fill('Browser-only-password-42!');await page.getByLabel('Role',{exact:true}).selectOption('admin');await tab('Create account');await page.getByRole('heading',{name:'Recorded result'}).waitFor();results.push('Named account creation through console');
+ await page.locator('summary').filter({hasText:'Sign in with an individual analyst account'}).click();await page.getByLabel('Username',{exact:true}).fill('browser-admin');await page.getByLabel('Password',{exact:true}).fill('Browser-only-password-42!');await tab('Sign in');await page.getByRole('heading',{name:'From signals to a defensible investigation.'}).waitFor();await tab('Connect / refresh');await page.getByRole('heading',{name:'Individual analyst accounts'}).waitFor();results.push('Individual login and authenticated refresh');
+ await tab('Integrity & audit');await tab('Verify all records');await page.getByText('Integrity checks passed',{exact:true}).waitFor();results.push('Evidence and derived-record integrity verification');
+ await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));await page.screenshot({path:path.join(root,'reports/console-mobile-v2.png'),fullPage:true});results.push('Mobile layout without horizontal overflow');
+ await tab('Sign out');await page.getByRole('heading',{name:'From signals to a defensible investigation.'}).waitFor();results.push('Session logout clears console access');
+ assert.deepEqual(errors,[]);writeFileSync(path.join(root,'reports/browser-tests-v2.json'),JSON.stringify({passed:results,consoleErrors:errors},null,2));console.log(JSON.stringify({passed:results},null,2));
+}catch(e){console.error(e);writeFileSync(path.join(temp,'browser-failure.log'),logs);process.exitCode=1}finally{if(browser)await browser.close();api.kill();ui.kill()}})();

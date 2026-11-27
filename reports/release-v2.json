@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "frontend_production_build": "passed, including TypeScript and static generation",
+  "browser_mode": "production build; local API 18188 and UI 3108",
+  "browser_checks": 10,
+  "browser_page_errors": 0,
+  "backend_passed": 205,
+  "backend_skipped": 1,
+  "limitations": [
+    "PostgreSQL integration skipped locally",
+    "Docker image builds and scans not run locally",
+    "No independent production effectiveness or penetration test"
+  ]
+}

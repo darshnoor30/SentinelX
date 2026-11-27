@@ -1,0 +1,5 @@
+{
+  "configuration_valid": true,
+  "scope": "Compose schema/interpolation only; synthetic image digests and fixture secrets; no containers started",
+  "output": ""
+}

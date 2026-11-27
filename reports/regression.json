@@ -1,0 +1,184 @@
+{
+  "baseline": {
+    "dataset_version": "auth-fixtures-1",
+    "dataset_sha256": "6c6a6d2d7eaca80bd07375c4af1c24565d27acc46a10a677a001da8f49d1742b",
+    "unit": "scenario, positive means repeated-failure pattern, not malicious intent",
+    "rule": {
+      "id": "SX-AUTH-001",
+      "version": "1.0.0",
+      "threshold": 5,
+      "window_seconds": 60
+    },
+    "cases": [
+      {
+        "scenario": "repeated_failures",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          20.0
+        ]
+      },
+      {
+        "scenario": "compromise_candidate",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          32.0
+        ]
+      },
+      {
+        "scenario": "user_typo",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "authorized_test_claim",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          20.0
+        ]
+      },
+      {
+        "scenario": "outside_window",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "threshold_boundary",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          60.0
+        ]
+      },
+      {
+        "scenario": "below_threshold",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "unrelated_accounts",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      }
+    ],
+    "metrics": {
+      "tp": 4,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "limitations": "Eight synthetic fixtures; not an estimate of production performance. Event-time latency is not wall-clock detection latency."
+  },
+  "candidate": {
+    "dataset_version": "auth-fixtures-1",
+    "dataset_sha256": "6c6a6d2d7eaca80bd07375c4af1c24565d27acc46a10a677a001da8f49d1742b",
+    "unit": "scenario, positive means repeated-failure pattern, not malicious intent",
+    "rule": {
+      "id": "SX-AUTH-001",
+      "version": "1.1.0",
+      "threshold": 7,
+      "window_seconds": 60
+    },
+    "cases": [
+      {
+        "scenario": "repeated_failures",
+        "expected": true,
+        "actual": false,
+        "passed": false,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "compromise_candidate",
+        "expected": true,
+        "actual": false,
+        "passed": false,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "user_typo",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "authorized_test_claim",
+        "expected": true,
+        "actual": false,
+        "passed": false,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "outside_window",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "threshold_boundary",
+        "expected": true,
+        "actual": false,
+        "passed": false,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "below_threshold",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "unrelated_accounts",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      }
+    ],
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 4,
+      "fn": 4,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "limitations": "Eight synthetic fixtures; not an estimate of production performance. Event-time latency is not wall-clock detection latency."
+  },
+  "delta": {
+    "precision": null,
+    "recall": -1.0,
+    "f1": -1.0,
+    "false_positive_rate": 0.0
+  },
+  "regressions": [
+    "repeated_failures",
+    "compromise_candidate",
+    "authorized_test_claim",
+    "threshold_boundary"
+  ],
+  "promotion_allowed": false,
+  "automatic_activation": false
+}

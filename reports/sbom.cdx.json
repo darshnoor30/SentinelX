@@ -1,0 +1,957 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:870e3595-28aa-4d06-8b49-c11d4f7b77c6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-25T18:41:52.166227+00:00",
+    "component": {
+      "type": "application",
+      "name": "SentinelX",
+      "version": "1.0.0"
+    },
+    "properties": [
+      {
+        "name": "scope",
+        "value": "Python build/test environment and npm lockfile inventory; excludes base OS/container layers"
+      },
+      {
+        "name": "python",
+        "value": "3.12.14"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "annotated-doc",
+      "version": "0.0.6",
+      "purl": "pkg:pypi/annotated-doc@0.0.6",
+      "bom-ref": "python:annotated-doc@0.0.6"
+    },
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "bom-ref": "python:annotated-types@0.8.0"
+    },
+    {
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "bom-ref": "python:anyio@4.16.0"
+    },
+    {
+      "type": "library",
+      "name": "boolean.py",
+      "version": "5.0",
+      "purl": "pkg:pypi/boolean.py@5.0",
+      "bom-ref": "python:boolean.py@5.0"
+    },
+    {
+      "type": "library",
+      "name": "CacheControl",
+      "version": "0.14.4",
+      "purl": "pkg:pypi/cachecontrol@0.14.4",
+      "bom-ref": "python:CacheControl@0.14.4"
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.10.23",
+      "purl": "pkg:pypi/certifi@2026.10.23",
+      "bom-ref": "python:certifi@2026.10.23"
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "purl": "pkg:pypi/charset-normalizer@3.5.2",
+      "bom-ref": "python:charset-normalizer@3.5.2"
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "bom-ref": "python:click@8.5.1"
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "bom-ref": "python:colorama@0.4.6"
+    },
+    {
+      "type": "library",
+      "name": "cyclonedx-python-lib",
+      "version": "11.12.0",
+      "purl": "pkg:pypi/cyclonedx-python-lib@11.12.0",
+      "bom-ref": "python:cyclonedx-python-lib@11.12.0"
+    },
+    {
+      "type": "library",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "purl": "pkg:pypi/defusedxml@0.7.1",
+      "bom-ref": "python:defusedxml@0.7.1"
+    },
+    {
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.163.1",
+      "purl": "pkg:pypi/fastapi@0.163.1",
+      "bom-ref": "python:fastapi@0.163.1"
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.2.10",
+      "purl": "pkg:pypi/filelock@4.2.10",
+      "bom-ref": "python:filelock@4.2.10"
+    },
+    {
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "bom-ref": "python:h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "bom-ref": "python:httpcore@1.0.9"
+    },
+    {
+      "type": "library",
+      "name": "httpx",
+      "version": "0.28.1",
+      "purl": "pkg:pypi/httpx@0.28.1",
+      "bom-ref": "python:httpx@0.28.1"
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.20",
+      "purl": "pkg:pypi/idna@3.20",
+      "bom-ref": "python:idna@3.20"
+    },
+    {
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "bom-ref": "python:iniconfig@2.3.1"
+    },
+    {
+      "type": "library",
+      "name": "license-expression",
+      "version": "30.4.4",
+      "purl": "pkg:pypi/license-expression@30.4.4",
+      "bom-ref": "python:license-expression@30.4.4"
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "bom-ref": "python:markdown-it-py@4.3.0"
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "bom-ref": "python:mdurl@0.1.2"
+    },
+    {
+      "type": "library",
+      "name": "msgpack",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/msgpack@1.2.4",
+      "bom-ref": "python:msgpack@1.2.4"
+    },
+    {
+      "type": "library",
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "purl": "pkg:pypi/opentelemetry-api@1.45.2",
+      "bom-ref": "python:opentelemetry-api@1.45.2"
+    },
+    {
+      "type": "library",
+      "name": "packageurl-python",
+      "version": "0.17.6",
+      "purl": "pkg:pypi/packageurl-python@0.17.6",
+      "bom-ref": "python:packageurl-python@0.17.6"
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.3",
+      "purl": "pkg:pypi/packaging@26.3",
+      "bom-ref": "python:packaging@26.3"
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "26.3",
+      "purl": "pkg:pypi/pip@26.3",
+      "bom-ref": "python:pip@26.3"
+    },
+    {
+      "type": "library",
+      "name": "pip-requirements-parser",
+      "version": "32.0.1",
+      "purl": "pkg:pypi/pip-requirements-parser@32.0.1",
+      "bom-ref": "python:pip-requirements-parser@32.0.1"
+    },
+    {
+      "type": "library",
+      "name": "pip_api",
+      "version": "0.0.35",
+      "purl": "pkg:pypi/pip-api@0.0.35",
+      "bom-ref": "python:pip_api@0.0.35"
+    },
+    {
+      "type": "library",
+      "name": "pip_audit",
+      "version": "2.10.1",
+      "purl": "pkg:pypi/pip-audit@2.10.1",
+      "bom-ref": "python:pip_audit@2.10.1"
+    },
+    {
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.14.5",
+      "purl": "pkg:pypi/platformdirs@4.14.5",
+      "bom-ref": "python:platformdirs@4.14.5"
+    },
+    {
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "bom-ref": "python:pluggy@1.7.0"
+    },
+    {
+      "type": "library",
+      "name": "psycopg",
+      "version": "3.3.9",
+      "purl": "pkg:pypi/psycopg@3.3.9",
+      "bom-ref": "python:psycopg@3.3.9"
+    },
+    {
+      "type": "library",
+      "name": "psycopg-binary",
+      "version": "3.3.9",
+      "purl": "pkg:pypi/psycopg-binary@3.3.9",
+      "bom-ref": "python:psycopg-binary@3.3.9"
+    },
+    {
+      "type": "library",
+      "name": "py-serializable",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/py-serializable@2.2.0",
+      "bom-ref": "python:py-serializable@2.2.0"
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.3",
+      "purl": "pkg:pypi/pydantic@2.14.3",
+      "bom-ref": "python:pydantic@2.14.3"
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.50.4",
+      "purl": "pkg:pypi/pydantic-core@2.50.4",
+      "bom-ref": "python:pydantic_core@2.50.4"
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "bom-ref": "python:Pygments@2.21.0"
+    },
+    {
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "purl": "pkg:pypi/pyparsing@3.3.3",
+      "bom-ref": "python:pyparsing@3.3.3"
+    },
+    {
+      "type": "library",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "bom-ref": "python:pytest@9.2.0"
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "bom-ref": "python:requests@2.34.2"
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "bom-ref": "python:rich@15.0.0"
+    },
+    {
+      "type": "library",
+      "name": "sortedcontainers",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/sortedcontainers@2.4.0",
+      "bom-ref": "python:sortedcontainers@2.4.0"
+    },
+    {
+      "type": "library",
+      "name": "SQLAlchemy",
+      "version": "2.1.8",
+      "purl": "pkg:pypi/sqlalchemy@2.1.8",
+      "bom-ref": "python:SQLAlchemy@2.1.8"
+    },
+    {
+      "type": "library",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "bom-ref": "python:starlette@1.10.0"
+    },
+    {
+      "type": "library",
+      "name": "tomli",
+      "version": "2.5.0",
+      "purl": "pkg:pypi/tomli@2.5.0",
+      "bom-ref": "python:tomli@2.5.0"
+    },
+    {
+      "type": "library",
+      "name": "tomli_w",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/tomli-w@1.2.0",
+      "bom-ref": "python:tomli_w@1.2.0"
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "bom-ref": "python:typing-inspection@0.4.5"
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "bom-ref": "python:typing_extensions@4.16.0"
+    },
+    {
+      "type": "library",
+      "name": "tzdata",
+      "version": "2026.6",
+      "purl": "pkg:pypi/tzdata@2026.6",
+      "bom-ref": "python:tzdata@2026.6"
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "bom-ref": "python:urllib3@2.8.0"
+    },
+    {
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "purl": "pkg:pypi/uvicorn@0.54.0",
+      "bom-ref": "python:uvicorn@0.54.0"
+    },
+    {
+      "type": "library",
+      "name": "@emnapi/runtime",
+      "version": "1.11.3",
+      "bom-ref": "npm:node_modules/@emnapi/runtime",
+      "purl": "pkg:npm/%40emnapi/runtime@1.11.3"
+    },
+    {
+      "type": "library",
+      "name": "@img/colour",
+      "version": "1.1.0",
+      "bom-ref": "npm:node_modules/@img/colour",
+      "purl": "pkg:npm/%40img/colour@1.1.0"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-darwin-arm64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-darwin-arm64",
+      "purl": "pkg:npm/%40img/sharp-darwin-arm64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-darwin-x64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-darwin-x64",
+      "purl": "pkg:npm/%40img/sharp-darwin-x64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-freebsd-wasm32",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-freebsd-wasm32",
+      "purl": "pkg:npm/%40img/sharp-freebsd-wasm32@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-darwin-arm64",
+      "purl": "pkg:npm/%40img/sharp-libvips-darwin-arm64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-darwin-x64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-darwin-x64",
+      "purl": "pkg:npm/%40img/sharp-libvips-darwin-x64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-arm",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-arm",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-arm64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-arm64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-ppc64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-ppc64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-riscv64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-riscv64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-s390x",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-s390x",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-s390x@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linux-x64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linuxmusl-arm64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-arm64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "version": "1.3.4",
+      "bom-ref": "npm:node_modules/@img/sharp-libvips-linuxmusl-x64",
+      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-x64@1.3.4"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-arm",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-arm",
+      "purl": "pkg:npm/%40img/sharp-linux-arm@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-arm64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-arm64",
+      "purl": "pkg:npm/%40img/sharp-linux-arm64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-ppc64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-ppc64",
+      "purl": "pkg:npm/%40img/sharp-linux-ppc64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-riscv64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-riscv64",
+      "purl": "pkg:npm/%40img/sharp-linux-riscv64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-s390x",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-s390x",
+      "purl": "pkg:npm/%40img/sharp-linux-s390x@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linux-x64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linux-x64",
+      "purl": "pkg:npm/%40img/sharp-linux-x64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linuxmusl-arm64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linuxmusl-arm64",
+      "purl": "pkg:npm/%40img/sharp-linuxmusl-arm64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-linuxmusl-x64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-linuxmusl-x64",
+      "purl": "pkg:npm/%40img/sharp-linuxmusl-x64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-wasm32",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-wasm32",
+      "purl": "pkg:npm/%40img/sharp-wasm32@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-webcontainers-wasm32",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-webcontainers-wasm32",
+      "purl": "pkg:npm/%40img/sharp-webcontainers-wasm32@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-win32-arm64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-win32-arm64",
+      "purl": "pkg:npm/%40img/sharp-win32-arm64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-win32-ia32",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-win32-ia32",
+      "purl": "pkg:npm/%40img/sharp-win32-ia32@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/@img/sharp-win32-x64",
+      "purl": "pkg:npm/%40img/sharp-win32-x64@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "@next/env",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/env",
+      "purl": "pkg:npm/%40next/env@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-darwin-arm64",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-darwin-arm64",
+      "purl": "pkg:npm/%40next/swc-darwin-arm64@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-darwin-x64",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-darwin-x64",
+      "purl": "pkg:npm/%40next/swc-darwin-x64@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-linux-arm64-gnu",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-linux-arm64-gnu",
+      "purl": "pkg:npm/%40next/swc-linux-arm64-gnu@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-linux-arm64-musl",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-linux-arm64-musl",
+      "purl": "pkg:npm/%40next/swc-linux-arm64-musl@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-linux-x64-gnu",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-linux-x64-gnu",
+      "purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-linux-x64-musl",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-linux-x64-musl",
+      "purl": "pkg:npm/%40next/swc-linux-x64-musl@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-win32-arm64-msvc",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-win32-arm64-msvc",
+      "purl": "pkg:npm/%40next/swc-win32-arm64-msvc@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@next/swc-win32-x64-msvc",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/@next/swc-win32-x64-msvc",
+      "purl": "pkg:npm/%40next/swc-win32-x64-msvc@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "@swc/helpers",
+      "version": "0.5.23",
+      "bom-ref": "npm:node_modules/@swc/helpers",
+      "purl": "pkg:npm/%40swc/helpers@0.5.23"
+    },
+    {
+      "type": "library",
+      "name": "@types/node",
+      "version": "26.6.6",
+      "bom-ref": "npm:node_modules/@types/node",
+      "purl": "pkg:npm/%40types/node@26.6.6"
+    },
+    {
+      "type": "library",
+      "name": "@types/react",
+      "version": "19.3.0",
+      "bom-ref": "npm:node_modules/@types/react",
+      "purl": "pkg:npm/%40types/react@19.3.0"
+    },
+    {
+      "type": "library",
+      "name": "@types/react-dom",
+      "version": "19.3.0",
+      "bom-ref": "npm:node_modules/@types/react-dom",
+      "purl": "pkg:npm/%40types/react-dom@19.3.0"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-aix-ppc64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-aix-ppc64",
+      "purl": "pkg:npm/%40typescript/typescript-aix-ppc64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-darwin-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-darwin-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-darwin-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-darwin-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-darwin-x64",
+      "purl": "pkg:npm/%40typescript/typescript-darwin-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-freebsd-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-freebsd-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-freebsd-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-freebsd-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-freebsd-x64",
+      "purl": "pkg:npm/%40typescript/typescript-freebsd-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-arm",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-arm",
+      "purl": "pkg:npm/%40typescript/typescript-linux-arm@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-linux-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-loong64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-loong64",
+      "purl": "pkg:npm/%40typescript/typescript-linux-loong64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-mips64el",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-mips64el",
+      "purl": "pkg:npm/%40typescript/typescript-linux-mips64el@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-ppc64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-ppc64",
+      "purl": "pkg:npm/%40typescript/typescript-linux-ppc64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-riscv64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-riscv64",
+      "purl": "pkg:npm/%40typescript/typescript-linux-riscv64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-s390x",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-s390x",
+      "purl": "pkg:npm/%40typescript/typescript-linux-s390x@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-linux-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-linux-x64",
+      "purl": "pkg:npm/%40typescript/typescript-linux-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-netbsd-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-netbsd-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-netbsd-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-netbsd-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-netbsd-x64",
+      "purl": "pkg:npm/%40typescript/typescript-netbsd-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-openbsd-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-openbsd-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-openbsd-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-openbsd-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-openbsd-x64",
+      "purl": "pkg:npm/%40typescript/typescript-openbsd-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-sunos-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-sunos-x64",
+      "purl": "pkg:npm/%40typescript/typescript-sunos-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-win32-arm64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-win32-arm64",
+      "purl": "pkg:npm/%40typescript/typescript-win32-arm64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "@typescript/typescript-win32-x64",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/@typescript/typescript-win32-x64",
+      "purl": "pkg:npm/%40typescript/typescript-win32-x64@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.37",
+      "bom-ref": "npm:node_modules/baseline-browser-mapping",
+      "purl": "pkg:npm/baseline-browser-mapping@2.11.37"
+    },
+    {
+      "type": "library",
+      "name": "caniuse-lite",
+      "version": "1.0.30001826",
+      "bom-ref": "npm:node_modules/caniuse-lite",
+      "purl": "pkg:npm/caniuse-lite@1.0.30001826"
+    },
+    {
+      "type": "library",
+      "name": "client-only",
+      "version": "0.0.1",
+      "bom-ref": "npm:node_modules/client-only",
+      "purl": "pkg:npm/client-only@0.0.1"
+    },
+    {
+      "type": "library",
+      "name": "csstype",
+      "version": "3.2.3",
+      "bom-ref": "npm:node_modules/csstype",
+      "purl": "pkg:npm/csstype@3.2.3"
+    },
+    {
+      "type": "library",
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "bom-ref": "npm:node_modules/detect-libc",
+      "purl": "pkg:npm/detect-libc@2.1.2"
+    },
+    {
+      "type": "library",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "bom-ref": "npm:node_modules/nanoid",
+      "purl": "pkg:npm/nanoid@3.3.20"
+    },
+    {
+      "type": "library",
+      "name": "next",
+      "version": "16.4.6",
+      "bom-ref": "npm:node_modules/next",
+      "purl": "pkg:npm/next@16.4.6"
+    },
+    {
+      "type": "library",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "bom-ref": "npm:node_modules/picocolors",
+      "purl": "pkg:npm/picocolors@1.1.1"
+    },
+    {
+      "type": "library",
+      "name": "playwright",
+      "version": "1.65.1",
+      "bom-ref": "npm:node_modules/playwright",
+      "purl": "pkg:npm/playwright@1.65.1"
+    },
+    {
+      "type": "library",
+      "name": "playwright-core",
+      "version": "1.65.1",
+      "bom-ref": "npm:node_modules/playwright-core",
+      "purl": "pkg:npm/playwright-core@1.65.1"
+    },
+    {
+      "type": "library",
+      "name": "postcss",
+      "version": "8.5.23",
+      "bom-ref": "npm:node_modules/postcss",
+      "purl": "pkg:npm/postcss@8.5.23"
+    },
+    {
+      "type": "library",
+      "name": "react",
+      "version": "19.3.1",
+      "bom-ref": "npm:node_modules/react",
+      "purl": "pkg:npm/react@19.3.1"
+    },
+    {
+      "type": "library",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "bom-ref": "npm:node_modules/react-dom",
+      "purl": "pkg:npm/react-dom@19.3.1"
+    },
+    {
+      "type": "library",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "bom-ref": "npm:node_modules/scheduler",
+      "purl": "pkg:npm/scheduler@0.28.0"
+    },
+    {
+      "type": "library",
+      "name": "semver",
+      "version": "7.8.6",
+      "bom-ref": "npm:node_modules/semver",
+      "purl": "pkg:npm/semver@7.8.6"
+    },
+    {
+      "type": "library",
+      "name": "sharp",
+      "version": "0.35.5",
+      "bom-ref": "npm:node_modules/sharp",
+      "purl": "pkg:npm/sharp@0.35.5"
+    },
+    {
+      "type": "library",
+      "name": "source-map-js",
+      "version": "1.2.2",
+      "bom-ref": "npm:node_modules/source-map-js",
+      "purl": "pkg:npm/source-map-js@1.2.2"
+    },
+    {
+      "type": "library",
+      "name": "styled-jsx",
+      "version": "5.1.6",
+      "bom-ref": "npm:node_modules/styled-jsx",
+      "purl": "pkg:npm/styled-jsx@5.1.6"
+    },
+    {
+      "type": "library",
+      "name": "tslib",
+      "version": "2.9.1",
+      "bom-ref": "npm:node_modules/tslib",
+      "purl": "pkg:npm/tslib@2.9.1"
+    },
+    {
+      "type": "library",
+      "name": "typescript",
+      "version": "7.0.2",
+      "bom-ref": "npm:node_modules/typescript",
+      "purl": "pkg:npm/typescript@7.0.2"
+    },
+    {
+      "type": "library",
+      "name": "undici-types",
+      "version": "8.9.0",
+      "bom-ref": "npm:node_modules/undici-types",
+      "purl": "pkg:npm/undici-types@8.9.0"
+    }
+  ]
+}

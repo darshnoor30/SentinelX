@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "evidence_count": 0,
+  "restored_sessions_invalidated": true,
+  "elapsed_seconds": 53.92464890005067,
+  "snapshot_sha256": "a483b65b583e1fc4479b1069334ac4613ba9d24c356a203f7a16d1f7866b50c8",
+  "limits": [
+    "SQLite only",
+    "Local unencrypted files; apply restrictive host ACLs",
+    "No production RPO/RTO claim",
+    "Does not validate cloud identity or PostgreSQL restore"
+  ]
+}

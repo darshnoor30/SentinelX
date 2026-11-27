@@ -1,0 +1,135 @@
+name: sentinelx-${SX_TENANT_ID:?Set organization ID}
+x-hardening: &hardening
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  logging:
+    driver: local
+    options: {max-size: "10m", max-file: "3"}
+services:
+  edge:
+    <<: *hardening
+    image: ${CADDY_IMAGE:?Set tested image digest}
+    environment: {SX_DOMAIN: "${SX_DOMAIN:?Set domain}"}
+    ports: ["80:8080", "443:8443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [edge]
+    mem_limit: 256m
+    pids_limit: 100
+    depends_on: [gateway]
+  gateway:
+    <<: *hardening
+    image: ${OIDC_PROXY_IMAGE:?Set tested OAuth2 Proxy image digest}
+    command:
+      - --http-address=0.0.0.0:4180
+      - --provider=oidc
+      - --oidc-issuer-url=${OIDC_ISSUER:?Set organization issuer}
+      - --client-id=${OIDC_CLIENT_ID:?Set organization client}
+      - --client-secret-file=/run/secrets/oidc_client_secret
+      - --cookie-secret-file=/run/secrets/oidc_cookie_secret
+      - --redirect-url=https://${SX_DOMAIN}/oauth2/callback
+      - --upstream=http://console:3000/
+      - --email-domain=${OIDC_EMAIL_DOMAIN:?Set allowed email domain}
+      - --allowed-group=${OIDC_ALLOWED_GROUP:?Set organization group}
+      - --scope=openid profile email groups
+      - --code-challenge-method=S256
+      - --insecure-oidc-skip-nonce=false
+      - --cookie-name=__Host-sentinelx
+      - --cookie-secure=true
+      - --cookie-httponly=true
+      - --cookie-samesite=lax
+      - --cookie-expire=1h
+      - --cookie-refresh=5m
+      - --reverse-proxy=true
+      - --pass-basic-auth=false
+      - --pass-user-headers=true
+      - --pass-authorization-header=false
+      - --pass-access-token=false
+      - --request-logging=false
+      - --auth-logging=false
+      - --show-debug-on-error=false
+    secrets: [oidc_client_secret, oidc_cookie_secret]
+    networks: [edge, application]
+    mem_limit: 256m
+    pids_limit: 100
+    depends_on: [console]
+  console:
+    <<: *hardening
+    image: ${CONSOLE_IMAGE:?Set tested console image digest}
+    networks: [application]
+    mem_limit: 512m
+    pids_limit: 100
+    tmpfs: [/tmp]
+    depends_on:
+      api: {condition: service_healthy}
+  api:
+    <<: *hardening
+    image: ${API_IMAGE:?Set tested API image digest}
+    environment:
+      SX_ENV: production
+      SX_TENANT_ID: ${SX_TENANT_ID}
+      SX_PUBLIC_URL: https://${SX_DOMAIN}
+      SX_ALLOWED_HOSTS: ${SX_DOMAIN},api,127.0.0.1,localhost
+      SX_AUTH_GATEWAY: oidc-proxy
+      SX_OIDC_ISSUER: ${OIDC_ISSUER}
+      SX_BOOTSTRAP_TOKENS: "false"
+      SX_PROCESSOR_ENABLED: "true"
+      SX_MAX_EVENTS: ${SX_MAX_EVENTS:-10000}
+      SX_MAX_PENDING: ${SX_MAX_PENDING:-1000}
+      DATABASE_URL_FILE: /run/secrets/database_url
+      SX_CHECKPOINT_KEY_FILE: /run/secrets/checkpoint_key
+      PYTHONDONTWRITEBYTECODE: "1"
+    command: [uvicorn, "sentinelx.api:create_app", --factory, --host, "0.0.0.0", --port, "8000", --workers, "1", --no-proxy-headers, --no-access-log, --limit-concurrency, "50", --timeout-keep-alive, "5"]
+    secrets: [database_url, checkpoint_key]
+    networks: [application, database]
+    mem_limit: 1g
+    pids_limit: 100
+    tmpfs: [/tmp]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    depends_on:
+      db: {condition: service_healthy}
+  db:
+    image: ${POSTGRES_IMAGE:?Set tested PostgreSQL 17 image digest}
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: sentinelx
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_root_password
+    secrets: [db_root_password, db_app_password]
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-database.sh:/docker-entrypoint-initdb.d/10-sentinelx.sh:ro
+    networks: [database]
+    mem_limit: 1g
+    pids_limit: 150
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U postgres -d sentinelx"]
+      interval: 5s
+      retries: 10
+    logging:
+      driver: local
+      options: {max-size: "10m", max-file: "3"}
+networks:
+  edge: {}
+  application: {internal: true}
+  database: {internal: true}
+volumes:
+  postgres_data: {}
+  caddy_data: {}
+  caddy_config: {}
+secrets:
+  database_url: {file: "${SX_SECRET_DIR:?Set private secret directory}/database_url"}
+  db_root_password: {file: "${SX_SECRET_DIR}/db_root_password"}
+  db_app_password: {file: "${SX_SECRET_DIR}/db_app_password"}
+  checkpoint_key: {file: "${SX_SECRET_DIR}/checkpoint_key"}
+  oidc_client_secret: {file: "${SX_SECRET_DIR}/oidc_client_secret"}
+  oidc_cookie_secret: {file: "${SX_SECRET_DIR}/oidc_cookie_secret"}

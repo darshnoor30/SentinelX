@@ -1,0 +1,36 @@
+{
+    admin off
+    http_port 8080
+    https_port 8443
+}
+{$SX_DOMAIN} {
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        X-Frame-Options DENY
+        -Server
+    }
+    @dataset_upload {
+        method POST
+        path /api/v1/datasets/*/files
+    }
+    @ordinary_request {
+        not {
+            method POST
+            path /api/v1/datasets/*/files
+        }
+    }
+    request_body @dataset_upload {
+        max_size 10485760
+    }
+    request_body @ordinary_request {
+        max_size 65536
+    }
+    reverse_proxy gateway:4180 {
+        header_up -X-Forwarded-User
+        header_up -X-Forwarded-Email
+        header_up -X-Auth-Request-User
+        header_up -X-Auth-Request-Email
+    }
+}

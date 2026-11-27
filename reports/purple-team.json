@@ -1,0 +1,246 @@
+{
+  "id": "247ee6ec9e3c4e46bc7f2880065ba21f",
+  "created_at": "2026-11-15T19:29:51.560090+00:00",
+  "simulated": true,
+  "rule": {
+    "id": "SX-AUTH-001",
+    "version": "1.0.0",
+    "threshold": 5,
+    "window_seconds": 60
+  },
+  "dataset_version": "auth-fixtures-1",
+  "dataset_sha256": "6c6a6d2d7eaca80bd07375c4af1c24565d27acc46a10a677a001da8f49d1742b",
+  "stages": [
+    "synthetic simulation",
+    "real ingestion",
+    "detection",
+    "investigation",
+    "dry-run recommendation",
+    "expected/actual validation"
+  ],
+  "results": [
+    {
+      "scenario": "repeated_failures",
+      "expected": true,
+      "detected": true,
+      "passed": true,
+      "evidence": [
+        "b248b3190c5c4997b546fdd873ba5dec",
+        "0a1f6ed8a665459198f1d0ee22492617",
+        "295e9824b04d468ab8c0cbf9eb558515",
+        "eb1a3ddec6b34c42b67a5d5d2daae42c",
+        "66e8c4b9a03144f3abf66f62054dd203",
+        "753fa921214345f0a6e3214e5d0f5ac9"
+      ],
+      "incident_ids": [
+        "32bab7e6e4be44f73280f1cd1443ffb8e895fc0bf78a6128d54d5af895b1b650"
+      ],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "compromise_candidate",
+      "expected": true,
+      "detected": true,
+      "passed": true,
+      "evidence": [
+        "876b13d452e947b7876e492b6ca2866f",
+        "c7437662bbbb4b018ccaa1ea1efefdc6",
+        "439d7ba1a21046e981cc7045b0f4556d",
+        "e5adcf04e45c4c5babf9990931aa6da8",
+        "c8f7b6b56c574f7eba5dd3f833769128",
+        "16b0e232c31f44d9b06b8707ce0357b0"
+      ],
+      "incident_ids": [
+        "cc3e6aee420d2ebd9b435ae481abb88960acd48a75f1c8b9934af08317ac8d19"
+      ],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "user_typo",
+      "expected": false,
+      "detected": false,
+      "passed": true,
+      "evidence": [
+        "c33780c1eaf244cc86cf0b27435b8b91",
+        "8c8adb3c5c784243bdfcea5f4466cfb7",
+        "641ee7e45cb8427aa8065a1df7453b70"
+      ],
+      "incident_ids": [],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "authorized_test_claim",
+      "expected": true,
+      "detected": true,
+      "passed": true,
+      "evidence": [
+        "0099bc9cda3c48a6bde3a8b623bd29a5",
+        "38f476ee84534164944905ef61281525",
+        "a5ff5200765a442ea80c5258d162afdc",
+        "e349f2b31f4d490794119c33c6daab24",
+        "a591771acb2c4414a4603a1c41f81fc6",
+        "f558ef908a5f43bba1bbd8f384fd8850"
+      ],
+      "incident_ids": [
+        "e6431aac644cbcd0db294c9ee49c346307bbe1ed74fb681037e7a5a91d5632a7"
+      ],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "outside_window",
+      "expected": false,
+      "detected": false,
+      "passed": true,
+      "evidence": [
+        "207d3cd3cb554455a8a4663a39e2e525",
+        "651e7eefe3204f72a5dd5b1e7992426c",
+        "018f0c09958e4b10beda0a0e0bd2816b",
+        "023063790b2a4c13bd1106d08ea39b73",
+        "629d745e7fee4cde935d36b9f15f3346",
+        "cfb442f249e34226bf8ff0386ca3267e"
+      ],
+      "incident_ids": [],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "threshold_boundary",
+      "expected": true,
+      "detected": true,
+      "passed": true,
+      "evidence": [
+        "87e0ad0d9e724fcb8fcb68e5e358e760",
+        "42023d82c3b0415882af86d57477fb42",
+        "4bee4313d528470d986c8858147c73e1",
+        "77d3d61b0b964c20a399645ed477c8dc",
+        "610150f8e5814eb3b8364c2c931773f2"
+      ],
+      "incident_ids": [
+        "eeff313eecc6423eeef1ae1f334bbbbb7b4c69062b76c12e0ff086b45b5abf31"
+      ],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "below_threshold",
+      "expected": false,
+      "detected": false,
+      "passed": true,
+      "evidence": [
+        "58846ce6a6684d599437ad6300d3e137",
+        "d43a4a36c639432ea1d6ceca47f838f6",
+        "ae8812cf8b6d4187a304bd807aaea9f0",
+        "9793de858fdd4d52af9b1e057e91dd62"
+      ],
+      "incident_ids": [],
+      "response": "dry-run recommendations only"
+    },
+    {
+      "scenario": "unrelated_accounts",
+      "expected": false,
+      "detected": false,
+      "passed": true,
+      "evidence": [
+        "779cfe5414ee4a3b9bd5e744e49b72f6",
+        "6e2495643b774b778ac6f9beb6aa78a4",
+        "f2812cfe3b744349a369badd6924236a",
+        "6c1a87585831401887b66fa92b09c82a",
+        "9e9aa80ed5704d1fb947736a9faf805a",
+        "1c855833245445889a48fb265a242968"
+      ],
+      "incident_ids": [],
+      "response": "dry-run recommendations only"
+    }
+  ],
+  "benchmark": {
+    "dataset_version": "auth-fixtures-1",
+    "dataset_sha256": "6c6a6d2d7eaca80bd07375c4af1c24565d27acc46a10a677a001da8f49d1742b",
+    "unit": "scenario, positive means repeated-failure pattern, not malicious intent",
+    "rule": {
+      "id": "SX-AUTH-001",
+      "version": "1.0.0",
+      "threshold": 5,
+      "window_seconds": 60
+    },
+    "cases": [
+      {
+        "scenario": "repeated_failures",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          20.0
+        ]
+      },
+      {
+        "scenario": "compromise_candidate",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          32.0
+        ]
+      },
+      {
+        "scenario": "user_typo",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "authorized_test_claim",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          20.0
+        ]
+      },
+      {
+        "scenario": "outside_window",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "threshold_boundary",
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "event_time_latency_seconds": [
+          60.0
+        ]
+      },
+      {
+        "scenario": "below_threshold",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      },
+      {
+        "scenario": "unrelated_accounts",
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "event_time_latency_seconds": []
+      }
+    ],
+    "metrics": {
+      "tp": 4,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "limitations": "Eight synthetic fixtures; not an estimate of production performance. Event-time latency is not wall-clock detection latency."
+  },
+  "events": 42,
+  "elapsed_seconds": 0.903881399994134,
+  "events_per_second": 46.4662731197617,
+  "all_passed": true,
+  "containment_effectiveness": "NOT TESTED: no real response executed"
+}

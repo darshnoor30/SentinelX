@@ -1,0 +1,17 @@
+{
+  "passed": [
+    "Authenticated empty state",
+    "Seventeen persisted scenarios and nine-rule catalog",
+    "Queue filtering and triage ordering",
+    "Session-linked incident, interactive graph and original evidence",
+    "Scoped analyst attestation changes hypothesis assessment",
+    "Readable baseline/candidate regression and blocked eligibility",
+    "Named account creation through console",
+    "Individual login and authenticated refresh",
+    "Evidence and derived-record integrity verification",
+    "Mobile layout without horizontal overflow",
+    "Session logout clears console access",
+    "Live background processing acknowledges evidence and creates an incident"
+  ],
+  "consoleErrors": []
+}

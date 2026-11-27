@@ -1,0 +1,16 @@
+node_modules
+.next
+*.log
+
+.next-*
+.test-work
+
+.v2*
+.local/
+
+.v3*
+.v4*
+.b1*
+.r1*
+.env*
+*.key

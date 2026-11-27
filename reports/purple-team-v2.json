@@ -1,0 +1,1877 @@
+{
+  "id": "9765f02046ca45fab79eb0ad67961702",
+  "created_at": "2026-11-17T16:33:02.280075+00:00",
+  "simulated": true,
+  "dataset_version": "multisource-2",
+  "results": [
+    {
+      "scenario": "brute_force",
+      "expected": [
+        "SX-AUTH-001"
+      ],
+      "actual": [
+        "SX-AUTH-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "fb8316446271d6a8e259f569204193acccaf5127a62325244acea549c8942730"
+      ],
+      "evidence": [
+        "010a58312f3a4e4388724d481794c63f",
+        "08ec779e62e04c768678f4e80916c58a",
+        "5db6eb6e59aa4dfb899dd69079fa5cf3",
+        "e1be87bf3f584e11addd9032b0deb255",
+        "f34d3db9b738461e8fbf131e38c3a54b",
+        "9eec19fe94d949f3a10870023c1b9b78"
+      ]
+    },
+    {
+      "scenario": "spray",
+      "expected": [
+        "SX-AUTH-002"
+      ],
+      "actual": [
+        "SX-AUTH-002"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "ee48ec3eb0b22937bd1f5678da01564e559e87ec2e3d07c7359f4ba35403279d"
+      ],
+      "evidence": [
+        "faa867c29e504d9ea62ecf980bd59615",
+        "e94697b1e97d4219a5967c34b7ed0c5f",
+        "0d50f657233040e08d7aff853af15736",
+        "c424fb02b3e64005a130f283beafa1ea",
+        "f2f0c6e517e543618a70497b45d8d221",
+        "e2d80187a4dd4cb99e5e52ec977fb209"
+      ]
+    },
+    {
+      "scenario": "distributed",
+      "expected": [
+        "SX-AUTH-003"
+      ],
+      "actual": [
+        "SX-AUTH-003"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "89561f9df08352f17507fe16473d8da1b1c4cbc731225daa64b9031f95665a28"
+      ],
+      "evidence": [
+        "9a37cdda62964107a9d9617d112fac2a",
+        "fbd5420d37e44b059c6e21c2d45f807f",
+        "88c0d4efcff947388b9945f782e3c376",
+        "756add69b7714b0681ac419281b10070",
+        "efe8bb854d7443c49a95560174dcdbc2",
+        "5e6da91a07a748a884e8c05060a098ee"
+      ]
+    },
+    {
+      "scenario": "suspicious_execution",
+      "expected": [
+        "SX-END-001"
+      ],
+      "actual": [
+        "SX-END-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "ebc3d71a6d19ca721343a47d153e1eeae8e082d8e5c2c9f9aa6af92b6a55a23d"
+      ],
+      "evidence": [
+        "7fb9371cfeb242dbae42d639d004526e"
+      ]
+    },
+    {
+      "scenario": "service_discovery",
+      "expected": [
+        "SX-NET-001"
+      ],
+      "actual": [
+        "SX-NET-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "75f37106db6e79ab3704bbcd35c1a16c9c6e808acdc6a39c63bd44663997fef8"
+      ],
+      "evidence": [
+        "067c896b54d24b869f7f4061a57d4f9a",
+        "13e1dd82d54740ff97dd0299d94f1188",
+        "ce3591ce6c424433bc141a63207830e6",
+        "2fabb8758302459c9b8029ad8134da79",
+        "a39c000200924dbc8843ebb33ab8e1ec",
+        "09ae518f5d094db2ae23782f916535f3",
+        "7d2c0d68618a4c938109d4984651f668",
+        "32b79390cb9d44319d999f86eb4060c8",
+        "f0d871903158414c925655f9de6dc940",
+        "d263dfead2dd4560bafc45f80494413a",
+        "77b70fc9d5a44d52b0238ac342cde16b"
+      ]
+    },
+    {
+      "scenario": "privilege_change",
+      "expected": [
+        "SX-ID-001"
+      ],
+      "actual": [
+        "SX-ID-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "d7f254b76847ecda16a66993123f61ffcbe8a920897ecc0c6de9c16ebe5b3def"
+      ],
+      "evidence": [
+        "03fccb89769844b28c4614ffafaa2c18"
+      ]
+    },
+    {
+      "scenario": "long_label_dns",
+      "expected": [
+        "SX-DNS-001"
+      ],
+      "actual": [
+        "SX-DNS-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "6e02ccd496df878439f138d1f9eb4ea2694aec702b7ebc93d33b31b774041542"
+      ],
+      "evidence": [
+        "c4d81f7199c4430994f91551dff2facc",
+        "9ebd2d2ed8b1435c9e3ec01b538a874f",
+        "5c92d1dffd8a4420ac7587a095db5c64",
+        "484a41a3d0fa455b9af37ebab731b4d4",
+        "f1082f745f674eb9aaf809dcefe71ba8",
+        "190a02e35ddc4b8c9d11e3721e821082",
+        "0c49cfb7b0444c1183819ba715f2b0bb",
+        "4937c7e7c2cf4b7c8db85c57fde59acb",
+        "c78521cb113f4daaa42ebc9572490247",
+        "3c77e66727864abd840f2529d8982464",
+        "abff62b59d554c498e779e2630f51358",
+        "5977fa2b9515434f89a94422872988ed",
+        "c8fda0825dd24a4d916cae4a63ed92a4",
+        "115f8f815fe84e0d9d0eb0ef5399d3ea",
+        "896b5ebf18b14ef28735096b69482a32",
+        "4184d1dde0884ddd9bf7b74adf75f8f7",
+        "c6ecd0132f30472ebd630e92861896b6",
+        "e5e2707c84024f23a3ff0afd37631b49",
+        "f4375c82d48c475094dd8ec6e150e624",
+        "7025f8de3a7849ffa44fe1a5e713761b",
+        "36b9759bd7f742fca23e2ad4598801a3"
+      ]
+    },
+    {
+      "scenario": "large_external_transfer",
+      "expected": [
+        "SX-NET-002"
+      ],
+      "actual": [
+        "SX-NET-002"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "66665ba592149bbfe659ac544af033ab69989aab7986ae75d803619634c2ca51"
+      ],
+      "evidence": [
+        "500f742fd5de46fdacf223a015fd9a86"
+      ]
+    },
+    {
+      "scenario": "session_linked_chain",
+      "expected": [
+        "SX-AUTH-001",
+        "SX-CHAIN-001",
+        "SX-END-001"
+      ],
+      "actual": [
+        "SX-AUTH-001",
+        "SX-CHAIN-001",
+        "SX-END-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "6f66f56e150a105e7d086998061f4d024f6beb74822e8bbdb21effabfda74ddf",
+        "e025dc7bc0a630c59c84168cd22d79f4db1c14efa0150c2f37e5513be95ca7ac",
+        "f2312516f95d952f66f22f32bd5c9ac5d144d0fdf3a9ad1cd1655054d01e9761"
+      ],
+      "evidence": [
+        "52e2de52075d4242a96d466281212337",
+        "cd8c2f6d47264e05aaf77759bd301067",
+        "9ecc79889eba440c8ce4e949759ecb06",
+        "0961b017471542389beda22cd49b9f30",
+        "4e9c11a170de461eb4db817939fcfc05",
+        "e7cc2661b62b439fa5c6a1f82628d32e",
+        "82668a686ad54a7088cb24df7bebd61d"
+      ]
+    },
+    {
+      "scenario": "unrelated_session_not_a_chain",
+      "expected": [
+        "SX-AUTH-001",
+        "SX-END-001"
+      ],
+      "actual": [
+        "SX-AUTH-001",
+        "SX-END-001"
+      ],
+      "passed": true,
+      "incident_ids": [
+        "3cc123d9e11e0159e54c03ae26f0bf5935e70b526076d55fb9bef105ce49103d",
+        "cc8861623e0a39195eb8d9aeba9590752504afc3b70a702e00175ea0458acc19"
+      ],
+      "evidence": [
+        "dfabd7b019774433bb5402a97c654c9d",
+        "150bcaf9f606432f94f0f4baddc30517",
+        "63f104dc62184e958da521db4c19f242",
+        "3c68af556a324f659f87b9bbd6657b0f",
+        "512efb06276a4f15b5138d110db3168f",
+        "c86fdc857c724243b40f37bfeb0a4b32",
+        "3f2dc0c280054ff2898386699317aa1b"
+      ]
+    },
+    {
+      "scenario": "typos",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "92999a0a7fd04bf9a803caa34d232619",
+        "9182bde86d804292939e2226a849b56c",
+        "22ae6fbad5c0488ca751ced4e64d26f3"
+      ]
+    },
+    {
+      "scenario": "benign_powershell",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "eebd24ff5d904c1e9130a44cd973c005"
+      ]
+    },
+    {
+      "scenario": "private_backup",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "bd3484e68a214961903c166b6a69a0b9"
+      ]
+    },
+    {
+      "scenario": "ordinary_dns",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "4184cab3500e43c39f4ae80744e61d62",
+        "87ac848ae20d4a57b44872c7f9f7da24",
+        "e7cc7304eea7458aa8bfd819b36e931d",
+        "6136682869324af6bc319642466ca6a4",
+        "b76178885b514dd18048ad702596e117",
+        "231d45d8f33b4ff5a59de90c79e5ecfe",
+        "8d58ce5e2f014a5ca637ac1a96aa0d68",
+        "1102df4453f24f39a50b470ed308fbc3",
+        "698f7d7d65d6496f9cfec3d74d8287c1",
+        "13f9eb8cd32e453b9c5d91a3140aa6ad",
+        "a118b589e28049b0928343add335e31b",
+        "e50dc9ade7d74526ac6a617e22ad4544",
+        "aec73b35d083490b8ad1d14b8adb2ad4",
+        "33aa1bca366643cbab55497a6aac4e65",
+        "5b31a72593754b48bac7772a774fd010",
+        "ea7bbd0a594a4c8d8d0c64e9953641ff",
+        "62c053e8f2bd406b868293955b7d5d5f",
+        "1aa9f373255c44139bfd9afba8494592",
+        "c61f9a6fee7544408e234437642aa49e",
+        "bf750ffe0fe74eeb9f11b38815c68e64",
+        "d174b0a343394e5d9aad4e0f8e371d63",
+        "98665cd8960e4f37a0180d8f93a3d6b3",
+        "88ca528c6c10443a8026b94c4efd5d02",
+        "d237671bca1d45a8b44d8df3eb495373",
+        "61a6e5aa1daf4e2cbbf9b187e8c04e71",
+        "0c587634adeb4705872bf5d92a001e37",
+        "837649e0fe624bf5ab3d755c6c32e36d",
+        "af7832b0194141888298217739a01d56",
+        "b5eb1301097747a79a434c4ad96bae0d",
+        "5037bd58d9ab48ebbd2e8276693423fb"
+      ]
+    },
+    {
+      "scenario": "slow_failures",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "b1661409b8354b3fb46a11a9b02f5f4b",
+        "27c1075a0486471c8a586122d37a4a90",
+        "019cc740342548ddac69936dc5cf9e0d",
+        "996914e427ff48a1b198c6a9c1517c00",
+        "82e8e4e43b87454f8bf39365d94d13dc",
+        "ca84f4942e664334b02cd1408d07d950"
+      ]
+    },
+    {
+      "scenario": "shared_ip_separate_assets",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "caa4974278cf4c34908a1e597231b23d",
+        "eb39ad5446fd410990ebc829a7bf9cee",
+        "b96d7137f8ef4853b7d623cae6b7d573",
+        "e60032b4ccdf4612a8692cb5b6a79c09",
+        "17a378d5bd06458e9297cb977a5206d0",
+        "f528b16a6f7e4388bd9b055a9150d3ed"
+      ]
+    },
+    {
+      "scenario": "repeat_connections",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "incident_ids": [],
+      "evidence": [
+        "e95161647f2544238b7a24c695ec866d",
+        "acd9d20f775e4a1f867c00f226b64532",
+        "eb41baa7ffd249ce810246f19da3eb66",
+        "bc9f2153d03c4c0bac0e1ca047c9a3de",
+        "0de6d93c964e43128abbe7b88c26a158",
+        "71fc6a319f6543aca464eb0204b56d0c",
+        "8eaf2aebb17440a8b8605410274e0730",
+        "a25383addb6e4240aebf1a1e8f400bd5",
+        "f776669ee97d45ef87031bd4cb7db619",
+        "6866e3a522d24b2998037c93f6bb3ff7",
+        "996eff6a808d41b5a58fe330d45cf11d",
+        "2cfb60007aa14e9fa7dcea952d62227e",
+        "585111e7784b4d03b2f887da05f1a644",
+        "28526f9de25c4678b274beb309dbb426",
+        "00649ac3f7d746ae80eb7a7dfd5c2b9d",
+        "9520c0fbcb0c4438b4cd6159f9528f1f",
+        "dca612a05ecb4c97ba157feb594cdd34",
+        "a993e2229e1d45a7af6b3d04fce8af3c",
+        "5a894e02bbf041bcb6d2f35980543bc9",
+        "27923f1df9c4450d85296c0b92ac74b1"
+      ]
+    }
+  ],
+  "benchmark": {
+    "dataset_version": "multisource-2",
+    "seed": 7103,
+    "dataset_sha256": "23b050a695a73ee3a92f953b8082517ea6e01b039c2508231769ac61de35dbeb",
+    "scenario_count": 170,
+    "cases": [
+      {
+        "scenario": "brute_force",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-1",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-1",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-1",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-1",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-1",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-1",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-1",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-1",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-1",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-1",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-1",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-2",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-2",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-2",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-2",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-2",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-2",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-2",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-2",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-2",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-2",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-2",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-3",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-3",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-3",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-3",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-3",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-3",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-3",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-3",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-3",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-3",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-3",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-4",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-4",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-4",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-4",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-4",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-4",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-4",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-4",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-4",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-4",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-4",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-5",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-5",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-5",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-5",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-5",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-5",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-5",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-5",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-5",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-5",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-5",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-6",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-6",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-6",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-6",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-6",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-6",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-6",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-6",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-6",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-6",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-6",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-7",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-7",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-7",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-7",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-7",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-7",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-7",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-7",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-7",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-7",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-7",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-8",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-8",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-8",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-8",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-8",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-8",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-8",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-8",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-8",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-8",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-8",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "brute_force-replay-9",
+        "expected": [
+          "SX-AUTH-001"
+        ],
+        "actual": [
+          "SX-AUTH-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "spray-replay-9",
+        "expected": [
+          "SX-AUTH-002"
+        ],
+        "actual": [
+          "SX-AUTH-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "distributed-replay-9",
+        "expected": [
+          "SX-AUTH-003"
+        ],
+        "actual": [
+          "SX-AUTH-003"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "suspicious_execution-replay-9",
+        "expected": [
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "service_discovery-replay-9",
+        "expected": [
+          "SX-NET-001"
+        ],
+        "actual": [
+          "SX-NET-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "privilege_change-replay-9",
+        "expected": [
+          "SX-ID-001"
+        ],
+        "actual": [
+          "SX-ID-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "long_label_dns-replay-9",
+        "expected": [
+          "SX-DNS-001"
+        ],
+        "actual": [
+          "SX-DNS-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "large_external_transfer-replay-9",
+        "expected": [
+          "SX-NET-002"
+        ],
+        "actual": [
+          "SX-NET-002"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "session_linked_chain-replay-9",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-CHAIN-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "unrelated_session_not_a_chain-replay-9",
+        "expected": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "actual": [
+          "SX-AUTH-001",
+          "SX-END-001"
+        ],
+        "passed": true
+      },
+      {
+        "scenario": "typos-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "benign_powershell-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "private_backup-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "ordinary_dns-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "slow_failures-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "shared_ip_separate_assets-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "scenario": "repeat_connections-replay-9",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      }
+    ],
+    "all_passed": true,
+    "elapsed_seconds": 0.11783110001124442,
+    "metrics": {
+      "tp": 130,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "unit": "scenario/rule positive pair",
+    "limitations": "Seventeen semantic scenarios with ten transformations each; not 170 independent attacks or production accuracy. No real attack traffic."
+  },
+  "events": 134,
+  "elapsed_seconds": 4.30751270003384,
+  "events_per_second": 31.108439912190462,
+  "all_passed": true,
+  "stages": [
+    "synthetic telemetry",
+    "validated ingestion",
+    "nine detection rules",
+    "investigation",
+    "dry-run recommendation",
+    "scenario/rule validation"
+  ],
+  "containment_effectiveness": "NOT TESTED: no real response execution"
+}

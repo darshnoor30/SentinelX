@@ -1,0 +1,250 @@
+{
+  "id": "7a3da2ad955da57b4da6ce0fa2c11e88735e1852b63e07f62b2cc5b603c5025b",
+  "experiment_id": "0d36f383a7a74a61a5c227a8e1622563",
+  "trained_by": "integration:trainer",
+  "created_at": "2026-11-25T18:39:21.398556+00:00",
+  "model": {
+    "algorithm": "standard_z",
+    "feature_version": "causal-v1",
+    "categories": [
+      "login_failed",
+      "process_start"
+    ],
+    "center": [
+      0.0,
+      2.9364647462287667,
+      2.5440274787267163,
+      1.160854012990759,
+      0.0,
+      2.06165778589756,
+      -0.7083351109536773,
+      -0.5398236025497215,
+      1.0,
+      0.0,
+      0.3225806451612903,
+      0.6774193548387096,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      2.074120030909738,
+      1.0,
+      1.5952577929975533,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "threshold": 2.0995276364272195,
+    "config": {
+      "threshold_quantile": 0.99,
+      "scale_floor": 1.0,
+      "window_seconds": 60,
+      "seed": 7103
+    },
+    "preprocessing": "Missing numerical values map to zero with explicit missing-identity flags; log1p count/size features; training-only categories/scales. Identifiers and command text are not model inputs.",
+    "training_feature_ranges": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.330733340286331
+      ],
+      [
+        1.0986122886681098,
+        4.065571340554209
+      ],
+      [
+        0.0,
+        3.9179637936169995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0986122886681098,
+        2.302585092994046
+      ],
+      [
+        -0.9732421365467661,
+        -0.34748220074564984
+      ],
+      [
+        -0.9376865786604477,
+        -0.22978185318318495
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "training_score_distribution": {
+      "count": 155,
+      "min": 0.727690545118396,
+      "max": 2.3914179900373025,
+      "mean": 1.0995183194169476,
+      "p50": 0.727690545118396,
+      "p95": 1.737005537222169,
+      "iqr_outliers": 0
+    }
+  },
+  "model_sha256": "e71c5602e1d909aba969a130ff7324d4e85da1d2bd8ac93f6a3a85c5eb71b612",
+  "dataset_roots": {
+    "64f8fa91ebd941a7b08e4b0da9ac9ef5": [
+      {
+        "id": "f830435fdb2e4709aad4a6fcf2d75432",
+        "sha256": "9200692ad74037b5234fe6f7da733d3e416b0ea8bb7f6d8ebb5bd16fc39b8b22",
+        "record_root": "bea9fd180512f97bb67f0a601b9ba894493d98065edc6a2c06fba35b4bc05ef9"
+      },
+      {
+        "id": "e904a7916dc840deb676530a80d2b971",
+        "sha256": "0324ee4e5f2cb4c761e10862808c37a046097a2ad800d034490e3980c3e86dec",
+        "record_root": "48760e87f1985371ae66fbc485d1159a9a3a600ca960671d689c49f9b7df7bb2"
+      },
+      {
+        "id": "4ba9e71c2c454220a151366c643b9b71",
+        "sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+        "record_root": "f58c48e95a3025dee30a5795632993fec5be1db59b932267fbe10454f611b597"
+      },
+      {
+        "id": "d388a00a0d004d2ba6b4c0fdcc19271e",
+        "sha256": "b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05",
+        "record_root": "57020095f83b170388ba95271be96ea3bd16c6f03aeb622d0b6ba0d5b1d11b3b"
+      }
+    ],
+    "024688009ae549b1a81fbdebe4b51025": [
+      {
+        "id": "1f2e038b68c2421f8aeb446b3b888b42",
+        "sha256": "e3d316fde69dc39af7cd391f9141329a2693d531facbba30a564683cbc8d941a",
+        "record_root": "e8550777fd37d52506892f372978872426225de5dd089ed2beefcf2f5ec3fbcf"
+      }
+    ],
+    "ca3bfe30bcf246d98f3d673c775024a3": [
+      {
+        "id": "d9b7d018e88f4f4eb4e241b206e9e993",
+        "sha256": "92ab741ca691f9b7308cc684864bee0b0bff1bb1e01440c4ab874a3afa3f4307",
+        "record_root": "3775f5010cd6ac869cb2a384e3eb959745b0dc53104560ce17957166e622490a"
+      }
+    ],
+    "4c756bd1e4f6486c85ac22f6e35784ad": [
+      {
+        "id": "bf07e38df6f2431f81b562b3fda0a965",
+        "sha256": "14550c40b75de0cc19a0a922fb0b183f04ddabb68c5defa3bb12c09bbd7215ad",
+        "record_root": "18412bdd2415742805e1764ee9cf9aacd301d260674bf3d7f856da8b6d5df2c8"
+      },
+      {
+        "id": "6fe542a5209a4c3fa02237fe15b3dcb5",
+        "sha256": "870c9b484d18c12ec01856ba49191815b08182a35b786299877f8db0ac6a516d",
+        "record_root": "c8f3c5d8d92e73020e4edd7a9737865ad34143e40861f0dfa0a1e0ec3969bb7c"
+      }
+    ],
+    "e4d011c3120e4f1f8cffb1b7b123fab7": [
+      {
+        "id": "00f193773f114e4cb04085c54d08decd",
+        "sha256": "557bdeb5618fafe895da44d24660fabc321d87b467404061267e9a6c05bbcab0",
+        "record_root": "c00286ecd08a0a705571e5c819f7627489961da3a07f3f1e7bc4d29f3809d620"
+      }
+    ]
+  },
+  "training_report": {
+    "records": 155,
+    "anomalies": 2,
+    "alert_fraction": 0.012903225806451613,
+    "score_distribution": {
+      "count": 155,
+      "min": 0.727690545118396,
+      "max": 2.3914179900373025,
+      "mean": 1.0995183194169476,
+      "p50": 0.727690545118396,
+      "p95": 1.737005537222169,
+      "iqr_outliers": 0
+    },
+    "inference_seconds": 0.0014247000217437744,
+    "milliseconds_per_record": 0.009191613043508223,
+    "unknown_action_fraction": 0.0,
+    "feature_outside_training_p05_p95_fraction": [
+      0.0,
+      0.03870967741935484,
+      0.0967741935483871,
+      0.05161290322580645,
+      0.0,
+      0.04516129032258064,
+      0.1032258064516129,
+      0.1032258064516129,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+  },
+  "validation_report": {
+    "records": 60788,
+    "anomalies": 60611,
+    "alert_fraction": 0.9970882411002171,
+    "score_distribution": {
+      "count": 60788,
+      "min": 0.7302064596268201,
+      "max": 10.359011860517029,
+      "mean": 9.506756914971895,
+      "p50": 9.930129483482549,
+      "p95": 10.266693870401006,
+      "iqr_outliers": 3270
+    },
+    "inference_seconds": 0.6710130000137724,
+    "milliseconds_per_record": 0.011038576692994875,
+    "unknown_action_fraction": 0.9977462657103375,
+    "feature_outside_training_p05_p95_fraction": [
+      0.9970882411002171,
+      0.0,
+      0.995196420346121,
+      3.290123050602092e-05,
+      0.9970882411002171,
+      0.9987662038560242,
+      0.9982397841679279,
+      1.0,
+      0.9985523458577351,
+      0.9970882411002171,
+      0.0,
+      0.0,
+      0.9977462657103375
+    ],
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "interpretation": "Anomaly volume and distribution shift only. No event labels: no classification metrics or false-positive rate."
+  },
+  "feature_version": "causal-v1",
+  "status": "candidate",
+  "promotion_scope": "Analyst research scoring only; no containment or maliciousness probability"
+}

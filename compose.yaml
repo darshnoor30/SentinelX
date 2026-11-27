@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: sentinelx
+      POSTGRES_PASSWORD: ${SX_DB_PASSWORD:?Set SX_DB_PASSWORD}
+      POSTGRES_DB: sentinelx
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentinelx"]
+      interval: 5s
+      retries: 10
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://sentinelx:${SX_DB_PASSWORD}@db/sentinelx
+      SX_VIEWER_TOKEN: ${SX_VIEWER_TOKEN:?Set SX_VIEWER_TOKEN}
+      SX_ANALYST_TOKEN: ${SX_ANALYST_TOKEN:?Set SX_ANALYST_TOKEN}
+      SX_ADMIN_TOKEN: ${SX_ADMIN_TOKEN:?Set SX_ADMIN_TOKEN}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:18080:8000"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  console:
+    build: ./frontend
+    depends_on: [api]
+    ports: ["127.0.0.1:3000:3000"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+volumes:
+  postgres_data:

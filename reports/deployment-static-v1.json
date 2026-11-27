@@ -1,0 +1,5 @@
+{
+  "configuration_valid": true,
+  "scope": "Compose interpolation/schema only with fixture values; no running containers or provider verification",
+  "error": ""
+}

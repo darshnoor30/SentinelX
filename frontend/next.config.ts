@@ -1,0 +1,8 @@
+import type { NextConfig } from 'next';
+const config: NextConfig = {
+  output: process.env.SX_STANDALONE === '1' ? 'standalone' : undefined,
+  distDir: process.env.SX_DIST_DIR || '.next',
+  async rewrites() { return [{ source: '/api/v1/:path*', destination: `${process.env.API_URL || 'http://127.0.0.1:18080'}/api/v1/:path*` }]; },
+  async headers() { return [{source:'/:path*',headers:[{key:'X-Content-Type-Options',value:'nosniff'},{key:'X-Frame-Options',value:'DENY'},{key:'Referrer-Policy',value:'no-referrer'}]}]; }
+};
+export default config;

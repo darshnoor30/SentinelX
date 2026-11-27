@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "packaged_on": "2026-11-22",
+  "backend_tested_on": "2026-11-20",
+  "backend_passed": 220,
+  "backend_skipped": 1,
+  "browser_passed": 12,
+  "frontend_build": "Compilation, TypeScript and prerender passed on 2026-11-20",
+  "compose_validation": "Static schema/interpolation passed; no containers started",
+  "npm_advisory_count": 0,
+  "npm_scan_date": "2026-11-20",
+  "python_advisory_count": 0,
+  "python_scan_date": "2026-11-22",
+  "production_launch_validated": false,
+  "limitations": [
+    "PostgreSQL integration skipped; no running service",
+    "Live Docker image, TLS, OIDC, isolation and restore acceptance unverified",
+    "No hosting provider, domain or SSO client configured",
+    "Full-history processing and process-local controls limit capacity",
+    "SBOM excludes container operating-system components"
+  ]
+}

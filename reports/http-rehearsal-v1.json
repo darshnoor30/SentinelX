@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-11-26T17:12:05.653032+00:00",
+  "transport": "localhost HTTP / uvicorn / SQLite",
+  "clients": 8,
+  "accepted_unique_events": 64,
+  "duplicate_retry_idempotent": true,
+  "quota_rejection_verified": true,
+  "rate_limit_verified": true,
+  "ingest_seconds": 2.4875385999912396,
+  "events_per_second": 25.72824397588258,
+  "request_p50_ms": 296.0339999990538,
+  "request_p95_ms": 374.8189999605529,
+  "restart_to_drained_seconds": 7.051040499994997,
+  "integrity_valid": true,
+  "lost_acknowledged_events": 0,
+  "unexpected_incidents": 0,
+  "limitations": [
+    "One short synthetic benign workload, not a soak test",
+    "No TLS/OIDC/reverse-proxy/PostgreSQL measured",
+    "No production throughput or detection-accuracy claim"
+  ]
+}

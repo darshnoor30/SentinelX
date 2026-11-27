@@ -1,0 +1,5 @@
+{
+  "files_checked": 119,
+  "findings": [],
+  "scope": "Limited private-key/AWS/GitHub credential pattern scan; not Trivy or a complete secret audit"
+}

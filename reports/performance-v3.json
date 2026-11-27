@@ -1,0 +1,46 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "samples": [
+    {
+      "events": 100,
+      "ingest_seconds": 2.0915079999831505,
+      "ingest_events_per_second": 47.81239182484868,
+      "ingest_p50_ms": 18.773050018353388,
+      "ingest_p95_ms": 35.89809994446114,
+      "full_verification_and_replay_seconds": 0.09928899997612461,
+      "idle_batch_seconds": 0.010777299990877509,
+      "recovered_pending_after_reopen": 100,
+      "pending_after_processing": 0,
+      "idle_audit_growth": 0,
+      "unexpected_incidents": 0
+    },
+    {
+      "events": 500,
+      "ingest_seconds": 13.949429699976463,
+      "ingest_events_per_second": 35.843759261415805,
+      "ingest_p50_ms": 26.205500005744398,
+      "ingest_p95_ms": 42.92749997694045,
+      "full_verification_and_replay_seconds": 0.28366339998319745,
+      "idle_batch_seconds": 0.010614100028760731,
+      "recovered_pending_after_reopen": 500,
+      "pending_after_processing": 0,
+      "idle_audit_growth": 0,
+      "unexpected_incidents": 0
+    },
+    {
+      "events": 1000,
+      "ingest_seconds": 32.68242179998197,
+      "ingest_events_per_second": 30.59748772964407,
+      "ingest_p50_ms": 32.37344999797642,
+      "ingest_p95_ms": 44.16809999383986,
+      "full_verification_and_replay_seconds": 0.4184908000170253,
+      "idle_batch_seconds": 0.010696100012864918,
+      "recovered_pending_after_reopen": 1000,
+      "pending_after_processing": 0,
+      "idle_audit_growth": 0,
+      "unexpected_incidents": 0
+    }
+  ],
+  "limitations": "Single local run per size; sequential direct-store SQLite writes and benign authentication-only data. Excludes HTTP/proxy/collector transport, concurrent load and alert-heavy workloads. Not production capacity or detection accuracy."
+}

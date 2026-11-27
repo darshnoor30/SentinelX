@@ -1,0 +1,1 @@
+Public report copies redact local Windows user-path prefixes. Numerical results are unchanged. Raw datasets, databases, credentials, private keys and generated build directories are excluded. The README reports local evidence; CI badges are intentionally omitted until hosted checks succeed.

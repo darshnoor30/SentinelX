@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "case": "plain_get_date",
+      "ground_truth_intent": "benign",
+      "expected_behavioral_alert": false,
+      "observed_alert": false,
+      "exit_code": 0,
+      "elapsed_seconds": 1.8228075000224635,
+      "evidence_id": "83321fe00e3b4a45bf0778c38a0c86d4",
+      "telemetry": {
+        "event_id": "f74c8650d5d140978e92f9f9cf9746ad",
+        "source": "local-subprocess-wrapper",
+        "timestamp": "2026-11-19T16:56:01.994317+00:00",
+        "event_type": "process",
+        "action": "process_start",
+        "user": "controlled-lab-operator",
+        "asset_id": "controlled-local-host",
+        "source_ip": "127.0.0.1",
+        "process_name": "powershell.exe",
+        "command_line": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -Command \"Get-Date -Format o\"",
+        "metadata": {
+          "pid": 21512,
+          "exit_code": 0,
+          "stdout_sha256": "ac562f1b9fef4e7e9acd56914b7beb1fa5094f5c8a03bc3709f9039e897bb8f8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "collection_method": "parent process observation",
+          "purpose": "benign Get-Date"
+        }
+      }
+    },
+    {
+      "case": "encoded_get_date",
+      "ground_truth_intent": "benign",
+      "expected_behavioral_alert": true,
+      "observed_alert": true,
+      "exit_code": 0,
+      "elapsed_seconds": 1.1523840999579988,
+      "evidence_id": "9c26f9d3318649cd9fde22d7d3bd9e27",
+      "telemetry": {
+        "event_id": "b429078cbd2e4dd9b6eeb1975f4d699a",
+        "source": "local-subprocess-wrapper",
+        "timestamp": "2026-11-19T16:56:03.816629+00:00",
+        "event_type": "process",
+        "action": "process_start",
+        "user": "controlled-lab-operator",
+        "asset_id": "controlled-local-host",
+        "source_ip": "127.0.0.1",
+        "process_name": "powershell.exe",
+        "command_line": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -EncodedCommand RwBlAHQALQBEAGEAdABlACAALQBGAG8AcgBtAGEAdAAgAG8A",
+        "metadata": {
+          "pid": 41144,
+          "exit_code": 0,
+          "stdout_sha256": "0deb4ed416f8ef61e6b6ca371c618f84c870d5a663ad0473a1df90ec2698271d",
+          "stderr_sha256": "a3639af5e23464fc391dae127fd5493f02c8178068a35866d9c7fdd35dcd623f",
+          "collection_method": "parent process observation",
+          "purpose": "benign Get-Date"
+        }
+      }
+    }
+  ],
+  "all_expectations_passed": true,
+  "integrity": {
+    "valid": true,
+    "errors": [],
+    "evidence_count": 2,
+    "checkpoint": {
+      "sequence": 5,
+      "digest": "e8920b3eb524cd78e9dc12ca305d0def896c89a2ba33fa3233858c7aec9595b7"
+    }
+  },
+  "limitations": "Actual harmless local subprocesses; no VM isolation or real attack/containment. Operator and asset are lab aliases. Collector metadata is unauthenticated. One encoded benign execution triggers the heuristic: a useful false-positive example, not maliciousness accuracy.",
+  "evidence_export": [
+    {
+      "id": "83321fe00e3b4a45bf0778c38a0c86d4",
+      "envelope": {
+        "encoding": "sx-json-v1",
+        "id": "83321fe00e3b4a45bf0778c38a0c86d4",
+        "namespace": "production",
+        "event": {
+          "schema_version": "1",
+          "event_id": "f74c8650d5d140978e92f9f9cf9746ad",
+          "timestamp": "2026-11-19T16:56:01.994317Z",
+          "source": "local-subprocess-wrapper",
+          "event_type": "process",
+          "user": "controlled-lab-operator",
+          "source_ip": "127.0.0.1",
+          "asset_id": "controlled-local-host",
+          "action": "process_start",
+          "session_id": null,
+          "process_name": "powershell.exe",
+          "command_line": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -Command \"Get-Date -Format o\"",
+          "destination_ip": null,
+          "destination_port": null,
+          "bytes_out": null,
+          "domain": null,
+          "metadata": {
+            "collection_method": "parent process observation",
+            "exit_code": 0,
+            "pid": 21512,
+            "purpose": "benign Get-Date",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "ac562f1b9fef4e7e9acd56914b7beb1fa5094f5c8a03bc3709f9039e897bb8f8"
+          }
+        },
+        "raw_sha256": "1fbe0dd8f13fa35f06dd10b3a83767ac4c12d283c2791ed8a1a0dd633351d74f",
+        "received_at": "2026-11-19T16:56:03.632093+00:00",
+        "collector": "local-lab-collector",
+        "simulated": false,
+        "adapter": "normalized-v1"
+      },
+      "sha256": "2ef8c2686ee7dadc5d54948508eb652ec2ec5f6fd9106b03a2ae868633ce8f4f",
+      "raw_base64": "eyJhY3Rpb24iOiJwcm9jZXNzX3N0YXJ0IiwiYXNzZXRfaWQiOiJjb250cm9sbGVkLWxvY2FsLWhvc3QiLCJjb21tYW5kX2xpbmUiOiJDOlxcV0lORE9XU1xcU3lzdGVtMzJcXFdpbmRvd3NQb3dlclNoZWxsXFx2MS4wXFxwb3dlcnNoZWxsLmV4ZSAtTm9Qcm9maWxlIC1Ob25JbnRlcmFjdGl2ZSAtQ29tbWFuZCBcIkdldC1EYXRlIC1Gb3JtYXQgb1wiIiwiZXZlbnRfaWQiOiJmNzRjODY1MGQ1ZDE0MDk3OGU5MmY5ZjljZjk3NDZhZCIsImV2ZW50X3R5cGUiOiJwcm9jZXNzIiwibWV0YWRhdGEiOnsiY29sbGVjdGlvbl9tZXRob2QiOiJwYXJlbnQgcHJvY2VzcyBvYnNlcnZhdGlvbiIsImV4aXRfY29kZSI6MCwicGlkIjoyMTUxMiwicHVycG9zZSI6ImJlbmlnbiBHZXQtRGF0ZSIsInN0ZGVycl9zaGEyNTYiOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1Iiwic3Rkb3V0X3NoYTI1NiI6ImFjNTYyZjFiOWZlZjRlN2U5YWNkNTY5MTRiN2JlYjFmYTUwOTRmNWM4YTAzYmMzNzA5ZjkwMzllODk3YmI4ZjgifSwicHJvY2Vzc19uYW1lIjoicG93ZXJzaGVsbC5leGUiLCJzb3VyY2UiOiJsb2NhbC1zdWJwcm9jZXNzLXdyYXBwZXIiLCJzb3VyY2VfaXAiOiIxMjcuMC4wLjEiLCJ0aW1lc3RhbXAiOiIyMDI2LTExLTE5VDE2OjU2OjAxLjk5NDMxNyswMDowMCIsInVzZXIiOiJjb250cm9sbGVkLWxhYi1vcGVyYXRvciJ9",
+      "audit_sequence": 1
+    },
+    {
+      "id": "9c26f9d3318649cd9fde22d7d3bd9e27",
+      "envelope": {
+        "encoding": "sx-json-v1",
+        "id": "9c26f9d3318649cd9fde22d7d3bd9e27",
+        "namespace": "production",
+        "event": {
+          "schema_version": "1",
+          "event_id": "b429078cbd2e4dd9b6eeb1975f4d699a",
+          "timestamp": "2026-11-19T16:56:03.816629Z",
+          "source": "local-subprocess-wrapper",
+          "event_type": "process",
+          "user": "controlled-lab-operator",
+          "source_ip": "127.0.0.1",
+          "asset_id": "controlled-local-host",
+          "action": "process_start",
+          "session_id": null,
+          "process_name": "powershell.exe",
+          "command_line": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -EncodedCommand RwBlAHQALQBEAGEAdABlACAALQBGAG8AcgBtAGEAdAAgAG8A",
+          "destination_ip": null,
+          "destination_port": null,
+          "bytes_out": null,
+          "domain": null,
+          "metadata": {
+            "collection_method": "parent process observation",
+            "exit_code": 0,
+            "pid": 41144,
+            "purpose": "benign Get-Date",
+            "stderr_sha256": "a3639af5e23464fc391dae127fd5493f02c8178068a35866d9c7fdd35dcd623f",
+            "stdout_sha256": "0deb4ed416f8ef61e6b6ca371c618f84c870d5a663ad0473a1df90ec2698271d"
+          }
+        },
+        "raw_sha256": "80c4d055ef4eb9608753567274a9d178969c978039eb177883906f96e645dcaa",
+        "received_at": "2026-11-19T16:56:04.892089+00:00",
+        "collector": "local-lab-collector",
+        "simulated": false,
+        "adapter": "normalized-v1"
+      },
+      "sha256": "1d34e22b9a28cd170664a18285a010517f2c896b0becdf34c8a67cf05aa8334d",
+      "raw_base64": "eyJhY3Rpb24iOiJwcm9jZXNzX3N0YXJ0IiwiYXNzZXRfaWQiOiJjb250cm9sbGVkLWxvY2FsLWhvc3QiLCJjb21tYW5kX2xpbmUiOiJDOlxcV0lORE9XU1xcU3lzdGVtMzJcXFdpbmRvd3NQb3dlclNoZWxsXFx2MS4wXFxwb3dlcnNoZWxsLmV4ZSAtTm9Qcm9maWxlIC1Ob25JbnRlcmFjdGl2ZSAtRW5jb2RlZENvbW1hbmQgUndCbEFIUUFMUUJFQUdFQWRBQmxBQ0FBTFFCR0FHOEFjZ0J0QUdFQWRBQWdBRzhBIiwiZXZlbnRfaWQiOiJiNDI5MDc4Y2JkMmU0ZGQ5YjZlZWIxOTc1ZjRkNjk5YSIsImV2ZW50X3R5cGUiOiJwcm9jZXNzIiwibWV0YWRhdGEiOnsiY29sbGVjdGlvbl9tZXRob2QiOiJwYXJlbnQgcHJvY2VzcyBvYnNlcnZhdGlvbiIsImV4aXRfY29kZSI6MCwicGlkIjo0MTE0NCwicHVycG9zZSI6ImJlbmlnbiBHZXQtRGF0ZSIsInN0ZGVycl9zaGEyNTYiOiJhMzYzOWFmNWUyMzQ2NGZjMzkxZGFlMTI3ZmQ1NDkzZjAyYzgxNzgwNjhhMzU4NjZkOWM3ZmRkMzVkY2Q2MjNmIiwic3Rkb3V0X3NoYTI1NiI6IjBkZWI0ZWQ0MTZmOGVmNjFlNmI2Y2EzNzFjNjE4Zjg0Yzg3MGQ1YTY2M2FkMDQ3M2ExZGY5MGVjMjY5ODI3MWQifSwicHJvY2Vzc19uYW1lIjoicG93ZXJzaGVsbC5leGUiLCJzb3VyY2UiOiJsb2NhbC1zdWJwcm9jZXNzLXdyYXBwZXIiLCJzb3VyY2VfaXAiOiIxMjcuMC4wLjEiLCJ0aW1lc3RhbXAiOiIyMDI2LTExLTE5VDE2OjU2OjAzLjgxNjYyOSswMDowMCIsInVzZXIiOiJjb250cm9sbGVkLWxhYi1vcGVyYXRvciJ9",
+      "audit_sequence": 3
+    }
+  ],
+  "audit_export": [
+    {
+      "sequence": 1,
+      "payload": {
+        "encoding": "sx-json-v1",
+        "time": "2026-11-19T16:56:03.632093+00:00",
+        "kind": "evidence_ingested",
+        "actor": "local-lab-collector",
+        "data": {
+          "id": "83321fe00e3b4a45bf0778c38a0c86d4",
+          "sha256": "2ef8c2686ee7dadc5d54948508eb652ec2ec5f6fd9106b03a2ae868633ce8f4f"
+        }
+      },
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "digest": "3951cdce537b65cfad3dc362b5efefbeeeec7908427e81b8a42139c783ed1d6d"
+    },
+    {
+      "sequence": 2,
+      "payload": {
+        "encoding": "sx-json-v1",
+        "time": "2026-11-19T16:56:03.791667+00:00",
+        "kind": "artifact_saved",
+        "actor": "system:processor",
+        "data": {
+          "id": "processor:production",
+          "kind": "processor",
+          "sha256": "54d7a9619fbadc6a7564c84d9063d388c903456c8ce48e0029d06ad9f07ef8eb"
+        }
+      },
+      "previous": "3951cdce537b65cfad3dc362b5efefbeeeec7908427e81b8a42139c783ed1d6d",
+      "digest": "16ce923fb2f38b55f148613ccc7b339e8dd6b808a8cb854729e9546578762d95"
+    },
+    {
+      "sequence": 3,
+      "payload": {
+        "encoding": "sx-json-v1",
+        "time": "2026-11-19T16:56:04.892089+00:00",
+        "kind": "evidence_ingested",
+        "actor": "local-lab-collector",
+        "data": {
+          "id": "9c26f9d3318649cd9fde22d7d3bd9e27",
+          "sha256": "1d34e22b9a28cd170664a18285a010517f2c896b0becdf34c8a67cf05aa8334d"
+        }
+      },
+      "previous": "16ce923fb2f38b55f148613ccc7b339e8dd6b808a8cb854729e9546578762d95",
+      "digest": "44122b12037d262a1a585c6d579a01d36b1a3caa15d2e062422df0be5ac6e287"
+    },
+    {
+      "sequence": 4,
+      "payload": {
+        "encoding": "sx-json-v1",
+        "time": "2026-11-19T16:56:04.940511+00:00",
+        "kind": "investigation",
+        "actor": "system:processor",
+        "data": {
+          "id": "5207fe2b2996fe63551c96769634a7ae15c252125510541da08db6e99a29b49e",
+          "assessment_sha256": "f685a13cfb8abb927171c84bac73e622e430d87569cdcdea59ad1c82d465d66e"
+        }
+      },
+      "previous": "44122b12037d262a1a585c6d579a01d36b1a3caa15d2e062422df0be5ac6e287",
+      "digest": "833b74e90b6abca5595564939cfb7cb4dd5e06ef3d4cb752ec0c0610dad56c60"
+    },
+    {
+      "sequence": 5,
+      "payload": {
+        "encoding": "sx-json-v1",
+        "time": "2026-11-19T16:56:04.951504+00:00",
+        "kind": "artifact_saved",
+        "actor": "system:processor",
+        "data": {
+          "id": "processor:production",
+          "kind": "processor",
+          "sha256": "8cc83145181f4cf99491667262efd56d7949baace0eecab2992fe0b597c146d9"
+        }
+      },
+      "previous": "833b74e90b6abca5595564939cfb7cb4dd5e06ef3d4cb752ec0c0610dad56c60",
+      "digest": "e8920b3eb524cd78e9dc12ca305d0def896c89a2ba33fa3233858c7aec9595b7"
+    }
+  ]
+}

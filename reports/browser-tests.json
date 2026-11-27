@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "Empty state and authenticated connection",
+    "Synthetic lifecycle persisted and displayed",
+    "Three hypotheses and evidence provenance drilldown",
+    "Candidate regression blocks eligibility",
+    "Ledger verification from console",
+    "Mobile width without horizontal overflow"
+  ],
+  "consoleErrors": []
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.3.0",
+  "date": "2026-11-20",
+  "backend_passed": 211,
+  "backend_skipped": 1,
+  "browser_passed": 12,
+  "frontend_build": "production compilation, strict type check and prerender passed",
+  "process_collector_cases": 2,
+  "exported_evidence_hashes_and_chain": "independently recomputed",
+  "limitations": [
+    "PostgreSQL service unavailable; conditional test skipped",
+    "Docker engine unavailable; image builds/scans unverified",
+    "Full-history batch replay remains a scaling limit",
+    "No held-out attack evaluation, independent penetration test or production-readiness claim"
+  ]
+}

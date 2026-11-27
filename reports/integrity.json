@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "errors": [],
+  "evidence_count": 42,
+  "checkpoint": {
+    "sequence": 47,
+    "digest": "42df669bc040f1dc53e5f1b127ba9e46581f77d4ccc13aab92d648cf9c3e3c8b"
+  }
+}

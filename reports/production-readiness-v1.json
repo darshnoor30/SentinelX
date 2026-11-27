@@ -1,0 +1,48 @@
+{
+  "local_work": "248 backend checks and 15 browser flows passed; one PostgreSQL-dependent skip",
+  "public_launch_ready": false,
+  "checked_on": "2026-11-26",
+  "launch_gates": [
+    {
+      "gate": "Container runtime and PostgreSQL acceptance",
+      "status": "blocked",
+      "evidence": "Docker daemon pipe absent; docker desktop start did not establish a daemon; WSL status returned access denied"
+    },
+    {
+      "gate": "Hosting, domain and identity provider",
+      "status": "not configured",
+      "evidence": "No provider/domain/SSO supplied; no deployment published"
+    },
+    {
+      "gate": "Public TLS/SSO and organization access isolation",
+      "status": "not executed",
+      "evidence": "Requires chosen platform and actual identity provider"
+    },
+    {
+      "gate": "Encrypted off-host backup and PostgreSQL restore",
+      "status": "not executed",
+      "evidence": "Local SQLite restore passed; does not establish this gate"
+    },
+    {
+      "gate": "Container OS/base-image advisory scan",
+      "status": "blocked",
+      "evidence": "No working container runtime"
+    },
+    {
+      "gate": "Representative concurrent/soak acceptance",
+      "status": "partial",
+      "evidence": "Short localhost HTTP rehearsal passed with eight clients; no public load claim"
+    },
+    {
+      "gate": "Independent labelled detection benchmark",
+      "status": "not available",
+      "evidence": "Current five scenario groups have no independently reviewed event-level labels"
+    }
+  ],
+  "implemented_since_last_review": [
+    "Mandatory production issuer/subject/account match",
+    "Password derivation outside evidence-write lock with concurrent-state recheck",
+    "Frozen overlap-checked independently reviewed benchmark workflow",
+    "Explicit small-training-sample disclosure"
+  ]
+}
