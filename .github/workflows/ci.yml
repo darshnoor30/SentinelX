@@ -45,10 +45,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Install checksum-pinned Trivy
+        # Upstream immutable release: https://github.com/aquasecurity/trivy/releases/tag/v0.76.2
+        run: |
+          curl --fail --location --retry 3 https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz -o "$RUNNER_TEMP/trivy.tar.gz"
+          echo "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf  $RUNNER_TEMP/trivy.tar.gz" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/trivy-bin"
+          tar -xzf "$RUNNER_TEMP/trivy.tar.gz" -C "$RUNNER_TEMP/trivy-bin" trivy
+          echo "$RUNNER_TEMP/trivy-bin" >> "$GITHUB_PATH"
       - name: Scan source for secrets and configuration issues
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           version: 'v0.76.2'
+          skip-setup-trivy: true
           scan-type: fs
           scan-ref: .
           scanners: secret,misconfig
@@ -62,6 +71,7 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           version: 'v0.76.2'
+          skip-setup-trivy: true
           image-ref: sentinelx-api:ci
           scanners: vuln
           exit-code: '1'
@@ -74,6 +84,7 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           version: 'v0.76.2'
+          skip-setup-trivy: true
           image-ref: sentinelx-console:ci
           scanners: vuln
           exit-code: '1'
