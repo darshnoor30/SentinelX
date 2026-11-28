@@ -25,6 +25,8 @@ SentinelX connects original telemetry to behavioral findings, competing hypothes
 
 **Status:** locally validated security engineering portfolio project. Public deployment acceptance and independent detection-effectiveness benchmarking remain open. No autonomous containment is performed.
 
+**Hosted validation (28 November):** 249 backend tests and 15 browser workflows passed; both images built. Container security scans remain blocked by known findings. See the [hosted validation and remediation record](docs/HOSTED_VALIDATION.md).
+
 ## What makes this project different
 
 | Capability | Engineering decision | Why it matters |
