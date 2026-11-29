@@ -1,6 +1,20 @@
-# Hosted validation — 28 November 2026
+# Hosted validation
 
-Status: **portfolio pre-release; production security gate blocked**.
+Status: **portfolio pre-release; deployment acceptance pending**.
+
+## Container hardening follow-up
+
+[Hardening run](https://github.com/darshnoor30/SentinelX/actions/runs/46246188665) passed both complete jobs on implementation commit `23108863ce64a8f3fad1405e4107c7cd1e191748`: 249 backend tests including PostgreSQL, 15 browser workflows, frontend build, dependency audits, SBOM generation, source scan, final-image scans and container rehearsals. Its predecessor [run](https://github.com/darshnoor30/SentinelX/actions/runs/46246100943) also passed both jobs after the runtime changes.
+
+The API now uses an updated Alpine base and a runtime-only dependency lock. The final API image omits pip and ensurepip; the console omits npm and Yarn. Test dependencies remain in a separate API test stage. Both final-image HIGH/CRITICAL scans pass without exclusions or `ignore-unfixed`. This is a point-in-time result, not proof that vulnerabilities cannot exist.
+
+The API test image passes 248 tests with one PostgreSQL-dependent skip; the separate validation job provides PostgreSQL. A built-image rehearsal verifies non-root execution, read-only filesystems, unauthorized and foreign-token rejection, viewer write denial, concurrent intake, duplicate handling, separate stores, survival of 16 acknowledged events across restart, queue drainage and console/API integration.
+
+The rehearsal uses synthetic events and development-mode SQLite. It does not establish production gateway isolation, real SSO, PostgreSQL disaster recovery or capacity. The PostgreSQL test separately checks that a bound database rejects a different organization. See [production acceptance](PRODUCTION_ACCEPTANCE.md) for the remaining launch gates.
+
+The older findings below are retained as historical evidence; they are not the scan inventory of the hardened images. Full new scan output and runtime image identities are retained in the hardening run's artifacts.
+
+## Earlier baseline — 28 November 2026
 
 [GitHub Actions run](https://github.com/darshnoor30/SentinelX/actions/runs/46050864460) tested implementation commit `a2812fa35acb2a19b51591e703c1322e481693f3`.
 
