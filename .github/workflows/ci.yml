@@ -99,7 +99,7 @@ jobs:
         if: ${{ !cancelled() && steps.api_build.outcome == 'success' }}
         run: |
           docker build --target test -t sentinelx-api-test:ci backend
-          docker run --rm --read-only --tmpfs /tmp sentinelx-api-test:ci
+          docker run --rm --read-only --tmpfs /tmp --mount type=bind,source="$PWD/scripts",target=/scripts,readonly sentinelx-api-test:ci
       - name: Exercise exact runtime images
         if: ${{ !cancelled() && steps.api_build.outcome == 'success' && steps.console_build.outcome == 'success' }}
         run: python3 scripts/check_containers.py

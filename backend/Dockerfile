@@ -20,3 +20,7 @@ USER 10001
 CMD ["python", "-m", "pytest", "tests", "-q", "-p", "no:cacheprovider"]
 
 FROM runtime AS final
+USER root
+# Package installation belongs to build/test stages, not the deployed API.
+RUN python -m pip uninstall -y pip && rm -rf /usr/local/lib/python3.12/ensurepip
+USER 10001
