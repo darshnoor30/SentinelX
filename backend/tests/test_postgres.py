@@ -20,6 +20,11 @@ def test_postgres_concurrency_and_migration():
     try:
         url=base.update_query_dict({'options':'-csearch_path='+schema})
         store=Store(url.render_as_string(hide_password=False))
+        from sentinelx.runtime import bind_tenant
+        bind_tenant(store, 'org-alpha')
+        bind_tenant(store, 'org-alpha')
+        with pytest.raises(RuntimeError, match='different organization'):
+            bind_tenant(store, 'org-beta')
         source=scenarios()[0]['events'][0]
         with ThreadPoolExecutor(max_workers=8) as pool:
             list(pool.map(lambda i:store.ingest(canonical({**source,'event_id':str(i)}),'postgres-test'),range(32)))
