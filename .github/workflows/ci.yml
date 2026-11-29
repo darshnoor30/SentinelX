@@ -66,6 +66,7 @@ jobs:
           format: json
           output: source-security.json
       - name: Build API image
+        id: api_build
         run: docker build -t sentinelx-api:ci backend
       - name: Scan API image
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
@@ -94,6 +95,14 @@ jobs:
           severity: HIGH,CRITICAL
           format: json
           output: console-container-security.json
+      - name: Test API on its runtime distribution
+        if: ${{ !cancelled() && steps.api_build.outcome == 'success' }}
+        run: |
+          docker build --target test -t sentinelx-api-test:ci backend
+          docker run --rm --read-only --tmpfs /tmp sentinelx-api-test:ci
+      - name: Exercise exact runtime images
+        if: ${{ !cancelled() && steps.api_build.outcome == 'success' && steps.console_build.outcome == 'success' }}
+        run: python3 scripts/check_containers.py
       - name: Summarize container vulnerabilities
         if: always()
         run: |
@@ -106,4 +115,6 @@ jobs:
         if: always()
         with:
           name: container-and-source-security
-          path: '*security.json'
+          path: |
+            *security.json
+            reports/container-runtime.json
